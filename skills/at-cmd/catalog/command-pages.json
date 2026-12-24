@@ -1,0 +1,7345 @@
+{
+  "schema_version": 1,
+  "documents": {
+    "quectel-ec200a-eg950a-esim@1.0": {
+      "sha256": "66fed0b2899cba6c6e07cd9c1e75eb392a70ec35e106bc743479fd77277bd707",
+      "commands": {
+        "AT+QESIM": {
+          "sections": [
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            22,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35
+          ],
+          "pages": [
+            5,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            22,
+            23,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36
+          ]
+        },
+        "AT+QESIM=\"delete\"": {
+          "sections": [
+            14
+          ],
+          "pages": [
+            5,
+            14
+          ]
+        },
+        "AT+QESIM=\"disable\"": {
+          "sections": [
+            13
+          ],
+          "pages": [
+            5,
+            13
+          ]
+        },
+        "AT+QESIM=\"download\"": {
+          "sections": [
+            20
+          ],
+          "pages": [
+            5,
+            20,
+            22,
+            26
+          ]
+        },
+        "AT+QESIM=\"eid\"": {
+          "sections": [
+            15
+          ],
+          "pages": [
+            5,
+            15,
+            16
+          ]
+        },
+        "AT+QESIM=\"eim_add\"": {
+          "sections": [
+            29
+          ],
+          "pages": [
+            5,
+            29
+          ]
+        },
+        "AT+QESIM=\"eim_list\"": {
+          "sections": [
+            30
+          ],
+          "pages": [
+            5,
+            30
+          ]
+        },
+        "AT+QESIM=\"eim_select\"": {
+          "sections": [
+            31
+          ],
+          "pages": [
+            5,
+            31
+          ]
+        },
+        "AT+QESIM=\"enable\"": {
+          "sections": [
+            12
+          ],
+          "pages": [
+            5,
+            12,
+            13
+          ]
+        },
+        "AT+QESIM=\"fallback\"": {
+          "sections": [
+            32
+          ],
+          "pages": [
+            5,
+            32,
+            33
+          ]
+        },
+        "AT+QESIM=\"fallback_return\"": {
+          "sections": [
+            33
+          ],
+          "pages": [
+            5,
+            33,
+            34
+          ]
+        },
+        "AT+QESIM=\"ipa_poll\"": {
+          "sections": [
+            27
+          ],
+          "pages": [
+            5,
+            27
+          ]
+        },
+        "AT+QESIM=\"ipa_timer\"": {
+          "sections": [
+            28
+          ],
+          "pages": [
+            5,
+            28
+          ]
+        },
+        "AT+QESIM=\"list\"": {
+          "sections": [
+            11
+          ],
+          "pages": [
+            5,
+            11,
+            12,
+            33,
+            34
+          ]
+        },
+        "AT+QESIM=\"nickname\"": {
+          "sections": [
+            14
+          ],
+          "pages": [
+            5,
+            14,
+            15
+          ]
+        },
+        "AT+QESIM=\"ntf_delete\"": {
+          "sections": [
+            17
+          ],
+          "pages": [
+            5,
+            17,
+            18
+          ]
+        },
+        "AT+QESIM=\"ntf_get\"": {
+          "sections": [
+            19
+          ],
+          "pages": [
+            5,
+            19
+          ]
+        },
+        "AT+QESIM=\"ntf_list\"": {
+          "sections": [
+            16
+          ],
+          "pages": [
+            5,
+            16,
+            17
+          ]
+        },
+        "AT+QESIM=\"ntf_report\"": {
+          "sections": [
+            18
+          ],
+          "pages": [
+            5,
+            14,
+            18
+          ]
+        },
+        "AT+QESIM=\"reset\"": {
+          "sections": [
+            31
+          ],
+          "pages": [
+            5,
+            31,
+            32
+          ]
+        },
+        "AT+QESIM=\"start\"": {
+          "sections": [
+            34
+          ],
+          "pages": [
+            5,
+            34,
+            35
+          ]
+        },
+        "AT+QESIM=\"stop\"": {
+          "sections": [
+            35
+          ],
+          "pages": [
+            5,
+            35,
+            36
+          ]
+        },
+        "AT+QESIM=\"trans\"": {
+          "sections": [
+            22
+          ],
+          "pages": [
+            5,
+            22,
+            23,
+            26
+          ]
+        }
+      }
+    },
+    "quectel-ec200a-slic@1.0": {
+      "sha256": "7de3fe9372d1e6e0aecba8795ca42e96200d41312ccc557520db42f9bc30d0ad",
+      "commands": {
+        "AT+CHLD": {
+          "sections": [],
+          "pages": [
+            11,
+            12,
+            13
+          ]
+        },
+        "AT+QSLIC": {
+          "sections": [
+            9
+          ],
+          "pages": [
+            5,
+            9,
+            10
+          ]
+        },
+        "AT+VTS": {
+          "sections": [],
+          "pages": [
+            11
+          ]
+        },
+        "ATA": {
+          "sections": [],
+          "pages": [
+            11,
+            12,
+            13
+          ]
+        },
+        "ATD": {
+          "sections": [],
+          "pages": [
+            11
+          ]
+        },
+        "ATH": {
+          "sections": [],
+          "pages": [
+            12,
+            13
+          ]
+        },
+        "AT^DSCI": {
+          "sections": [],
+          "pages": [
+            11,
+            12,
+            13
+          ]
+        }
+      }
+    },
+    "quectel-ec200t-cn-at@1.0": {
+      "sha256": "7e85247f601cfa635a1eba3c75d0bd6e5fb34df1107fddb59d0c558058f4fd84",
+      "commands": {
+        "AT": {
+          "sections": [],
+          "pages": [
+            39,
+            115
+          ]
+        },
+        "AT&C": {
+          "sections": [
+            31
+          ],
+          "pages": [
+            4,
+            31,
+            147,
+            149
+          ]
+        },
+        "AT&D": {
+          "sections": [
+            31
+          ],
+          "pages": [
+            4,
+            31,
+            147,
+            149
+          ]
+        },
+        "AT&F": {
+          "sections": [
+            17
+          ],
+          "pages": [
+            4,
+            7,
+            8,
+            17,
+            33,
+            34,
+            146
+          ]
+        },
+        "AT&V": {
+          "sections": [
+            18
+          ],
+          "pages": [
+            4,
+            8,
+            18,
+            148
+          ]
+        },
+        "AT&W": {
+          "sections": [
+            19
+          ],
+          "pages": [
+            4,
+            7,
+            8,
+            19,
+            33,
+            34,
+            60,
+            148
+          ]
+        },
+        "AT+CBST": {
+          "sections": [],
+          "pages": [
+            147
+          ]
+        },
+        "AT+CCFC": {
+          "sections": [],
+          "pages": [
+            68
+          ]
+        },
+        "AT+CCLK": {
+          "sections": [
+            142
+          ],
+          "pages": [
+            6,
+            142,
+            143
+          ]
+        },
+        "AT+CCWA": {
+          "sections": [],
+          "pages": [
+            68,
+            148,
+            155
+          ]
+        },
+        "AT+CEER": {
+          "sections": [
+            36
+          ],
+          "pages": [
+            5,
+            7,
+            8,
+            36,
+            37,
+            162
+          ]
+        },
+        "AT+CEREG": {
+          "sections": [
+            137
+          ],
+          "pages": [
+            6,
+            137,
+            138,
+            148,
+            149
+          ]
+        },
+        "AT+CFUN": {
+          "sections": [
+            26
+          ],
+          "pages": [
+            4,
+            26,
+            27
+          ]
+        },
+        "AT+CGACT": {
+          "sections": [
+            129
+          ],
+          "pages": [
+            6,
+            129,
+            130,
+            132
+          ]
+        },
+        "AT+CGATT": {
+          "sections": [
+            112
+          ],
+          "pages": [
+            6,
+            112,
+            113,
+            134
+          ]
+        },
+        "AT+CGCLASS": {
+          "sections": [
+            132
+          ],
+          "pages": [
+            6,
+            132,
+            136
+          ]
+        },
+        "AT+CGDATA": {
+          "sections": [
+            130
+          ],
+          "pages": [
+            6,
+            130
+          ]
+        },
+        "AT+CGDCONT": {
+          "sections": [
+            113
+          ],
+          "pages": [
+            6,
+            113,
+            115,
+            116,
+            119,
+            130,
+            131,
+            132
+          ]
+        },
+        "AT+CGEQMIN": {
+          "sections": [
+            125
+          ],
+          "pages": [
+            6,
+            125,
+            126
+          ]
+        },
+        "AT+CGEQREQ": {
+          "sections": [
+            120
+          ],
+          "pages": [
+            6,
+            120,
+            121,
+            122,
+            123,
+            124,
+            127,
+            128
+          ]
+        },
+        "AT+CGEREP": {
+          "sections": [
+            134
+          ],
+          "pages": [
+            6,
+            134,
+            135,
+            136,
+            148,
+            155
+          ]
+        },
+        "AT+CGMI": {
+          "sections": [
+            14
+          ],
+          "pages": [
+            4,
+            13,
+            14
+          ]
+        },
+        "AT+CGMM": {
+          "sections": [
+            15
+          ],
+          "pages": [
+            4,
+            13,
+            15
+          ]
+        },
+        "AT+CGMR": {
+          "sections": [
+            15
+          ],
+          "pages": [
+            4,
+            14,
+            15
+          ]
+        },
+        "AT+CGPADDR": {
+          "sections": [
+            131
+          ],
+          "pages": [
+            6,
+            114,
+            131,
+            132
+          ]
+        },
+        "AT+CGQMIN": {
+          "sections": [
+            118
+          ],
+          "pages": [
+            6,
+            118,
+            119
+          ]
+        },
+        "AT+CGQREQ": {
+          "sections": [
+            115
+          ],
+          "pages": [
+            6,
+            115,
+            116
+          ]
+        },
+        "AT+CGREG": {
+          "sections": [
+            133
+          ],
+          "pages": [
+            6,
+            133,
+            134,
+            147,
+            149,
+            153
+          ]
+        },
+        "AT+CGSMS": {
+          "sections": [
+            136
+          ],
+          "pages": [
+            6,
+            136,
+            137
+          ]
+        },
+        "AT+CGSN": {
+          "sections": [
+            17
+          ],
+          "pages": [
+            4,
+            16,
+            17
+          ]
+        },
+        "AT+CIMI": {
+          "sections": [
+            49
+          ],
+          "pages": [
+            5,
+            49
+          ]
+        },
+        "AT+CLCC": {
+          "sections": [],
+          "pages": [
+            36
+          ]
+        },
+        "AT+CLCK": {
+          "sections": [
+            50
+          ],
+          "pages": [
+            5,
+            50,
+            51,
+            54
+          ]
+        },
+        "AT+CLIP": {
+          "sections": [],
+          "pages": [
+            154
+          ]
+        },
+        "AT+CLVL": {
+          "sections": [],
+          "pages": [
+            148
+          ]
+        },
+        "AT+CMEE": {
+          "sections": [
+            27
+          ],
+          "pages": [
+            4,
+            27,
+            28,
+            147
+          ]
+        },
+        "AT+CMGD": {
+          "sections": [
+            86
+          ],
+          "pages": [
+            6,
+            86,
+            87
+          ]
+        },
+        "AT+CMGF": {
+          "sections": [
+            83
+          ],
+          "pages": [
+            6,
+            83,
+            84,
+            88,
+            89,
+            90,
+            91,
+            92,
+            94,
+            95,
+            96,
+            98,
+            99,
+            100,
+            101,
+            105,
+            107,
+            108,
+            109,
+            110,
+            147,
+            156
+          ]
+        },
+        "AT+CMGL": {
+          "sections": [
+            88
+          ],
+          "pages": [
+            6,
+            88,
+            89,
+            91
+          ]
+        },
+        "AT+CMGR": {
+          "sections": [
+            91
+          ],
+          "pages": [
+            6,
+            91,
+            95,
+            107,
+            110,
+            111
+          ]
+        },
+        "AT+CMGS": {
+          "sections": [
+            95
+          ],
+          "pages": [
+            6,
+            95,
+            96,
+            97,
+            98,
+            108,
+            109
+          ]
+        },
+        "AT+CMGW": {
+          "sections": [
+            98
+          ],
+          "pages": [
+            6,
+            98,
+            99,
+            101
+          ]
+        },
+        "AT+CMMS": {
+          "sections": [
+            97
+          ],
+          "pages": [
+            6,
+            97,
+            148
+          ]
+        },
+        "AT+CMSS": {
+          "sections": [
+            100
+          ],
+          "pages": [
+            6,
+            97,
+            100,
+            101
+          ]
+        },
+        "AT+CNMA": {
+          "sections": [
+            101
+          ],
+          "pages": [
+            6,
+            101,
+            102
+          ]
+        },
+        "AT+CNMI": {
+          "sections": [
+            103
+          ],
+          "pages": [
+            6,
+            86,
+            101,
+            102,
+            103,
+            105,
+            147,
+            154
+          ]
+        },
+        "AT+CNUM": {
+          "sections": [
+            76
+          ],
+          "pages": [
+            5,
+            76
+          ]
+        },
+        "AT+COLP": {
+          "sections": [],
+          "pages": [
+            148,
+            154
+          ]
+        },
+        "AT+COPN": {
+          "sections": [
+            70
+          ],
+          "pages": [
+            5,
+            70
+          ]
+        },
+        "AT+COPS": {
+          "sections": [
+            63
+          ],
+          "pages": [
+            5,
+            26,
+            27,
+            63,
+            64,
+            65,
+            69,
+            70
+          ]
+        },
+        "AT+CPAS": {
+          "sections": [
+            35
+          ],
+          "pages": [
+            5,
+            35,
+            36
+          ]
+        },
+        "AT+CPBF": {
+          "sections": [
+            77
+          ],
+          "pages": [
+            5,
+            77
+          ]
+        },
+        "AT+CPBR": {
+          "sections": [
+            78
+          ],
+          "pages": [
+            5,
+            78,
+            81
+          ]
+        },
+        "AT+CPBS": {
+          "sections": [
+            79
+          ],
+          "pages": [
+            5,
+            77,
+            78,
+            79,
+            80,
+            148
+          ]
+        },
+        "AT+CPBW": {
+          "sections": [
+            80
+          ],
+          "pages": [
+            6,
+            79,
+            80,
+            81
+          ]
+        },
+        "AT+CPIN": {
+          "sections": [
+            52
+          ],
+          "pages": [
+            5,
+            27,
+            28,
+            52,
+            53,
+            55
+          ]
+        },
+        "AT+CPMS": {
+          "sections": [
+            85
+          ],
+          "pages": [
+            6,
+            85,
+            86,
+            104,
+            147
+          ]
+        },
+        "AT+CPOL": {
+          "sections": [
+            68
+          ],
+          "pages": [
+            5,
+            68
+          ]
+        },
+        "AT+CPWD": {
+          "sections": [
+            54
+          ],
+          "pages": [
+            5,
+            54,
+            55
+          ]
+        },
+        "AT+CR": {
+          "sections": [],
+          "pages": [
+            147
+          ]
+        },
+        "AT+CRC": {
+          "sections": [],
+          "pages": [
+            147,
+            154
+          ]
+        },
+        "AT+CREG": {
+          "sections": [
+            65
+          ],
+          "pages": [
+            5,
+            65,
+            66,
+            147,
+            149,
+            153
+          ]
+        },
+        "AT+CRSM": {
+          "sections": [
+            56
+          ],
+          "pages": [
+            5,
+            56
+          ]
+        },
+        "AT+CSCA": {
+          "sections": [
+            84
+          ],
+          "pages": [
+            6,
+            84,
+            85
+          ]
+        },
+        "AT+CSCB": {
+          "sections": [
+            105
+          ],
+          "pages": [
+            6,
+            104,
+            105,
+            147
+          ]
+        },
+        "AT+CSCS": {
+          "sections": [
+            28
+          ],
+          "pages": [
+            4,
+            8,
+            10,
+            28,
+            29,
+            57,
+            76,
+            77,
+            78,
+            81,
+            83,
+            85,
+            89,
+            90,
+            93,
+            94,
+            96,
+            98,
+            99,
+            100,
+            101,
+            105,
+            109,
+            147,
+            156,
+            157,
+            158,
+            160,
+            161
+          ]
+        },
+        "AT+CSDH": {
+          "sections": [
+            106
+          ],
+          "pages": [
+            6,
+            95,
+            104,
+            106,
+            107,
+            147
+          ]
+        },
+        "AT+CSIM": {
+          "sections": [
+            55
+          ],
+          "pages": [
+            5,
+            55
+          ]
+        },
+        "AT+CSMP": {
+          "sections": [
+            107
+          ],
+          "pages": [
+            6,
+            107,
+            147,
+            156
+          ]
+        },
+        "AT+CSMS": {
+          "sections": [
+            82
+          ],
+          "pages": [
+            6,
+            82,
+            83,
+            95,
+            102,
+            147
+          ]
+        },
+        "AT+CSQ": {
+          "sections": [
+            67
+          ],
+          "pages": [
+            5,
+            21,
+            47,
+            67,
+            68
+          ]
+        },
+        "AT+CSSN": {
+          "sections": [],
+          "pages": [
+            155
+          ]
+        },
+        "AT+CSTA": {
+          "sections": [],
+          "pages": [
+            147
+          ]
+        },
+        "AT+CTZR": {
+          "sections": [
+            71
+          ],
+          "pages": [
+            5,
+            71,
+            72,
+            148,
+            154
+          ]
+        },
+        "AT+CTZU": {
+          "sections": [
+            70
+          ],
+          "pages": [
+            5,
+            70,
+            71
+          ]
+        },
+        "AT+CUSD": {
+          "sections": [],
+          "pages": [
+            148,
+            155
+          ]
+        },
+        "AT+CVHU": {
+          "sections": [],
+          "pages": [
+            148
+          ]
+        },
+        "AT+GMI": {
+          "sections": [
+            13
+          ],
+          "pages": [
+            4,
+            13,
+            14
+          ]
+        },
+        "AT+GMM": {
+          "sections": [
+            13
+          ],
+          "pages": [
+            4,
+            13,
+            15
+          ]
+        },
+        "AT+GMR": {
+          "sections": [
+            14
+          ],
+          "pages": [
+            4,
+            14,
+            15
+          ]
+        },
+        "AT+GSN": {
+          "sections": [
+            16
+          ],
+          "pages": [
+            4,
+            16,
+            17
+          ]
+        },
+        "AT+IFC": {
+          "sections": [
+            32
+          ],
+          "pages": [
+            4,
+            32,
+            33
+          ]
+        },
+        "AT+IPR": {
+          "sections": [
+            33
+          ],
+          "pages": [
+            5,
+            33,
+            34,
+            149
+          ]
+        },
+        "AT+QAUDLOOP": {
+          "sections": [],
+          "pages": [
+            148
+          ]
+        },
+        "AT+QAUDMOD": {
+          "sections": [],
+          "pages": [
+            148
+          ]
+        },
+        "AT+QAUGDCNT": {
+          "sections": [
+            140
+          ],
+          "pages": [
+            6,
+            139,
+            140,
+            141
+          ]
+        },
+        "AT+QCCID": {
+          "sections": [
+            57
+          ],
+          "pages": [
+            5,
+            57,
+            58
+          ]
+        },
+        "AT+QCFG": {
+          "sections": [
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45
+          ],
+          "pages": [
+            5,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46
+          ]
+        },
+        "AT+QCFG=\"band\"": {
+          "sections": [
+            42
+          ],
+          "pages": [
+            5,
+            42
+          ]
+        },
+        "AT+QCFG=\"gprsattach\"": {
+          "sections": [
+            38
+          ],
+          "pages": [
+            5,
+            38
+          ]
+        },
+        "AT+QCFG=\"nwscanmode\"": {
+          "sections": [
+            38
+          ],
+          "pages": [
+            5,
+            38,
+            39
+          ]
+        },
+        "AT+QCFG=\"nwscanseq\"": {
+          "sections": [
+            39
+          ],
+          "pages": [
+            5,
+            39
+          ]
+        },
+        "AT+QCFG=\"roamservice\"": {
+          "sections": [
+            40
+          ],
+          "pages": [
+            5,
+            40
+          ]
+        },
+        "AT+QCFG=\"servicedomain\"": {
+          "sections": [
+            41
+          ],
+          "pages": [
+            5,
+            41
+          ]
+        },
+        "AT+QCFG=\"urc/cache\"": {
+          "sections": [
+            45
+          ],
+          "pages": [
+            5,
+            45,
+            46
+          ]
+        },
+        "AT+QCFG=\"urc/ri/other\"": {
+          "sections": [
+            43
+          ],
+          "pages": [
+            5,
+            43
+          ]
+        },
+        "AT+QCFG=\"urcdelay\"": {
+          "sections": [
+            44
+          ],
+          "pages": [
+            5,
+            44
+          ]
+        },
+        "AT+QCMGR": {
+          "sections": [
+            110
+          ],
+          "pages": [
+            6,
+            110,
+            111
+          ]
+        },
+        "AT+QCMGS": {
+          "sections": [
+            108,
+            109
+          ],
+          "pages": [
+            6,
+            108,
+            109,
+            110,
+            111
+          ]
+        },
+        "AT+QGDCNT": {
+          "sections": [
+            138
+          ],
+          "pages": [
+            6,
+            138,
+            139,
+            140,
+            141
+          ]
+        },
+        "AT+QINDCFG": {
+          "sections": [
+            46
+          ],
+          "pages": [
+            5,
+            46
+          ]
+        },
+        "AT+QINISTAT": {
+          "sections": [
+            59
+          ],
+          "pages": [
+            5,
+            59
+          ]
+        },
+        "AT+QLTS": {
+          "sections": [
+            73
+          ],
+          "pages": [
+            5,
+            73,
+            74
+          ]
+        },
+        "AT+QNWINFO": {
+          "sections": [
+            74
+          ],
+          "pages": [
+            5,
+            74,
+            75
+          ]
+        },
+        "AT+QPINC": {
+          "sections": [
+            58
+          ],
+          "pages": [
+            5,
+            58
+          ]
+        },
+        "AT+QPOWD": {
+          "sections": [
+            142
+          ],
+          "pages": [
+            6,
+            11,
+            142,
+            155
+          ]
+        },
+        "AT+QSCLK": {
+          "sections": [
+            143
+          ],
+          "pages": [
+            6,
+            143,
+            144
+          ]
+        },
+        "AT+QSIMDET": {
+          "sections": [
+            59
+          ],
+          "pages": [
+            5,
+            59,
+            60,
+            61
+          ]
+        },
+        "AT+QSIMSTAT": {
+          "sections": [
+            60
+          ],
+          "pages": [
+            5,
+            60,
+            61
+          ]
+        },
+        "AT+QURCCFG": {
+          "sections": [
+            29
+          ],
+          "pages": [
+            4,
+            29,
+            30
+          ]
+        },
+        "ATA": {
+          "sections": [],
+          "pages": [
+            88
+          ]
+        },
+        "ATE": {
+          "sections": [
+            22
+          ],
+          "pages": [
+            4,
+            9,
+            22,
+            146,
+            148,
+            149
+          ]
+        },
+        "ATI": {
+          "sections": [
+            12
+          ],
+          "pages": [
+            4,
+            12,
+            23
+          ]
+        },
+        "ATQ": {
+          "sections": [
+            20
+          ],
+          "pages": [
+            4,
+            20,
+            146,
+            148,
+            149
+          ]
+        },
+        "ATS": {
+          "sections": [],
+          "pages": [
+            9
+          ]
+        },
+        "ATS0": {
+          "sections": [],
+          "pages": [
+            146,
+            148,
+            149
+          ]
+        },
+        "ATS10": {
+          "sections": [],
+          "pages": [
+            147,
+            148,
+            149
+          ]
+        },
+        "ATS3": {
+          "sections": [
+            23
+          ],
+          "pages": [
+            4,
+            23,
+            24,
+            146
+          ]
+        },
+        "ATS4": {
+          "sections": [
+            24
+          ],
+          "pages": [
+            4,
+            23,
+            24,
+            147
+          ]
+        },
+        "ATS5": {
+          "sections": [
+            24
+          ],
+          "pages": [
+            4,
+            24,
+            147
+          ]
+        },
+        "ATS6": {
+          "sections": [],
+          "pages": [
+            147
+          ]
+        },
+        "ATS7": {
+          "sections": [],
+          "pages": [
+            147,
+            148,
+            149
+          ]
+        },
+        "ATS8": {
+          "sections": [],
+          "pages": [
+            147
+          ]
+        },
+        "ATV": {
+          "sections": [
+            20
+          ],
+          "pages": [
+            4,
+            8,
+            20,
+            21,
+            147,
+            148,
+            149
+          ]
+        },
+        "ATX": {
+          "sections": [
+            25
+          ],
+          "pages": [
+            4,
+            25,
+            147,
+            148,
+            149
+          ]
+        },
+        "ATZ": {
+          "sections": [
+            19
+          ],
+          "pages": [
+            4,
+            7,
+            8,
+            19,
+            33,
+            34,
+            149
+          ]
+        }
+      }
+    },
+    "quectel-ec200x-ec600n-uac@1.1": {
+      "sha256": "b05807d784debf01ac1d31a9b9d5e0a21f347b602410bf13eecada76f20f76ff",
+      "commands": {
+        "AT+QAUDCFG": {
+          "sections": [
+            10,
+            11,
+            12,
+            13
+          ],
+          "pages": [
+            4,
+            5,
+            10,
+            11,
+            12,
+            13,
+            15,
+            16
+          ]
+        },
+        "AT+QAUDCFG=\"uacmode\"": {
+          "sections": [
+            10
+          ],
+          "pages": [
+            5,
+            10,
+            15,
+            16
+          ]
+        },
+        "AT+QAUDCFG=\"uacrxsamp\"": {
+          "sections": [
+            13
+          ],
+          "pages": [
+            4,
+            5,
+            13
+          ]
+        },
+        "AT+QAUDCFG=\"uactxsamp\"": {
+          "sections": [
+            12
+          ],
+          "pages": [
+            4,
+            5,
+            12
+          ]
+        },
+        "AT+QAUDCFG=\"uactype\"": {
+          "sections": [
+            11
+          ],
+          "pages": [
+            5,
+            11,
+            16
+          ]
+        },
+        "ATD": {
+          "sections": [],
+          "pages": [
+            18
+          ]
+        }
+      }
+    },
+    "quectel-ec200x-ec600s-eg912y-power-backoff@1.0": {
+      "sha256": "eae1a89846fa77c6d5dbc14e16f35550e5473da6b93aaf1db2379e2c3a6834d4",
+      "commands": {
+        "AT+QGRIP": {
+          "sections": [
+            10
+          ],
+          "pages": [
+            4,
+            8,
+            10,
+            11
+          ]
+        },
+        "AT+QPWRBACKOFF": {
+          "sections": [
+            8
+          ],
+          "pages": [
+            4,
+            8,
+            9,
+            10
+          ]
+        }
+      }
+    },
+    "quectel-ec200x-ec600x-eg912y-dfota@1.2": {
+      "sha256": "3c02b2c27b04b3a6c594e63995b8b5d4d71ee5ef8c12ef834182f5005ec5c6f6",
+      "commands": {
+        "AT+IFC": {
+          "sections": [],
+          "pages": [
+            16
+          ]
+        },
+        "AT+QCFG": {
+          "sections": [],
+          "pages": [
+            13,
+            15,
+            16,
+            17,
+            18
+          ]
+        },
+        "AT+QCFG=\"fota/cid\"": {
+          "sections": [],
+          "pages": [
+            13,
+            15
+          ]
+        },
+        "AT+QCFG=\"usbifc\"": {
+          "sections": [],
+          "pages": [
+            16,
+            17,
+            18
+          ]
+        },
+        "AT+QFOTADL": {
+          "sections": [
+            4,
+            11,
+            12,
+            14,
+            16,
+            18
+          ],
+          "pages": [
+            3,
+            4,
+            8,
+            9,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            18,
+            21,
+            22,
+            23
+          ]
+        },
+        "AT+QIACT": {
+          "sections": [],
+          "pages": [
+            13,
+            15
+          ]
+        },
+        "AT+QICSGP": {
+          "sections": [],
+          "pages": [
+            13,
+            15
+          ]
+        },
+        "ATI": {
+          "sections": [],
+          "pages": [
+            9
+          ]
+        }
+      }
+    },
+    "quectel-ec200x-ec600x-eg912y-ftm@1.1": {
+      "sha256": "9a5e82ab9721d441209e61341c50cd01098761f138fd20cbdc89da96f7353d19",
+      "commands": {
+        "AT+QRFTEST": {
+          "sections": [
+            11
+          ],
+          "pages": [
+            4,
+            11,
+            15
+          ]
+        },
+        "AT+QRFTESTMODE": {
+          "sections": [
+            8
+          ],
+          "pages": [
+            4,
+            8,
+            14,
+            15
+          ]
+        },
+        "AT+QRXFTM": {
+          "sections": [
+            9
+          ],
+          "pages": [
+            4,
+            9,
+            14
+          ]
+        }
+      }
+    },
+    "quectel-ecx00m-ecx00n-ec800k-tcpip@1.2": {
+      "sha256": "a6e2a22c89b108683dae13b57c76efb758218f77e018b66b77f9cb6267e95b91",
+      "commands": {
+        "AT&D": {
+          "sections": [],
+          "pages": [
+            10
+          ]
+        },
+        "AT+CCLK": {
+          "sections": [],
+          "pages": [
+            52
+          ]
+        },
+        "AT+CEREG": {
+          "sections": [],
+          "pages": [
+            9
+          ]
+        },
+        "AT+CFUN": {
+          "sections": [],
+          "pages": [
+            9
+          ]
+        },
+        "AT+CGEQMIN": {
+          "sections": [],
+          "pages": [
+            9,
+            22
+          ]
+        },
+        "AT+CGEQREQ": {
+          "sections": [],
+          "pages": [
+            9,
+            22
+          ]
+        },
+        "AT+CGQMIN": {
+          "sections": [],
+          "pages": [
+            9,
+            22
+          ]
+        },
+        "AT+CGQREQ": {
+          "sections": [],
+          "pages": [
+            9,
+            22
+          ]
+        },
+        "AT+CGREG": {
+          "sections": [],
+          "pages": [
+            9
+          ]
+        },
+        "AT+CPIN": {
+          "sections": [],
+          "pages": [
+            9
+          ]
+        },
+        "AT+QIACT": {
+          "sections": [
+            24
+          ],
+          "pages": [
+            5,
+            9,
+            24,
+            36,
+            38,
+            39,
+            45,
+            47,
+            48,
+            49,
+            50,
+            52
+          ]
+        },
+        "AT+QICFG": {
+          "sections": [
+            13
+          ],
+          "pages": [
+            4,
+            5,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            22,
+            53,
+            54
+          ]
+        },
+        "AT+QICFG=\"close/mode\"": {
+          "sections": [],
+          "pages": [
+            18
+          ]
+        },
+        "AT+QICFG=\"dataformat\"": {
+          "sections": [],
+          "pages": [
+            14
+          ]
+        },
+        "AT+QICFG=\"formatcfg\"": {
+          "sections": [],
+          "pages": [
+            18
+          ]
+        },
+        "AT+QICFG=\"passiveclosed\"": {
+          "sections": [],
+          "pages": [
+            15
+          ]
+        },
+        "AT+QICFG=\"pdp/retry\"": {
+          "sections": [],
+          "pages": [
+            19
+          ]
+        },
+        "AT+QICFG=\"qisend/timeout\"": {
+          "sections": [],
+          "pages": [
+            18
+          ]
+        },
+        "AT+QICFG=\"recv/ignore\"": {
+          "sections": [],
+          "pages": [
+            4,
+            17,
+            53,
+            54
+          ]
+        },
+        "AT+QICFG=\"recvind\"": {
+          "sections": [],
+          "pages": [
+            16
+          ]
+        },
+        "AT+QICFG=\"send/auto\"": {
+          "sections": [],
+          "pages": [
+            4,
+            17,
+            53
+          ]
+        },
+        "AT+QICFG=\"send/buffersize\"": {
+          "sections": [],
+          "pages": [
+            17
+          ]
+        },
+        "AT+QICFG=\"sendinfo\"": {
+          "sections": [],
+          "pages": [
+            19
+          ]
+        },
+        "AT+QICFG=\"tcp/accept\"": {
+          "sections": [],
+          "pages": [
+            17
+          ]
+        },
+        "AT+QICFG=\"tcp/keepalive\"": {
+          "sections": [],
+          "pages": [
+            16
+          ]
+        },
+        "AT+QICFG=\"tcp/retranscfg\"": {
+          "sections": [],
+          "pages": [
+            16
+          ]
+        },
+        "AT+QICFG=\"tcp/sendmode\"": {
+          "sections": [],
+          "pages": [
+            19
+          ]
+        },
+        "AT+QICFG=\"transpktsize\"": {
+          "sections": [],
+          "pages": [
+            14
+          ]
+        },
+        "AT+QICFG=\"transwaittm\"": {
+          "sections": [],
+          "pages": [
+            14
+          ]
+        },
+        "AT+QICFG=\"udp/readmode\"": {
+          "sections": [],
+          "pages": [
+            15
+          ]
+        },
+        "AT+QICFG=\"udp/sendmode\"": {
+          "sections": [],
+          "pages": [
+            15
+          ]
+        },
+        "AT+QICFG=\"viewmode\"": {
+          "sections": [],
+          "pages": [
+            15
+          ]
+        },
+        "AT+QICFG=\"wakeup/data\"": {
+          "sections": [],
+          "pages": [
+            4,
+            19,
+            22,
+            53
+          ]
+        },
+        "AT+QICLOSE": {
+          "sections": [
+            27
+          ],
+          "pages": [
+            5,
+            9,
+            11,
+            26,
+            27,
+            42,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51
+          ]
+        },
+        "AT+QICSGP": {
+          "sections": [
+            22
+          ],
+          "pages": [
+            5,
+            9,
+            22,
+            23,
+            24,
+            45
+          ]
+        },
+        "AT+QIDEACT": {
+          "sections": [
+            25
+          ],
+          "pages": [
+            5,
+            9,
+            25,
+            44,
+            45
+          ]
+        },
+        "AT+QIDNSCFG": {
+          "sections": [
+            39
+          ],
+          "pages": [
+            5,
+            39
+          ]
+        },
+        "AT+QIDNSGIP": {
+          "sections": [
+            39
+          ],
+          "pages": [
+            5,
+            39,
+            40
+          ]
+        },
+        "AT+QIGETERROR": {
+          "sections": [
+            41
+          ],
+          "pages": [
+            5,
+            26,
+            41,
+            52,
+            55
+          ]
+        },
+        "AT+QIOPEN": {
+          "sections": [
+            25
+          ],
+          "pages": [
+            5,
+            9,
+            10,
+            25,
+            26,
+            35,
+            45,
+            47,
+            48,
+            49,
+            50,
+            52
+          ]
+        },
+        "AT+QIRD": {
+          "sections": [
+            33
+          ],
+          "pages": [
+            5,
+            10,
+            11,
+            26,
+            33,
+            34,
+            42,
+            43,
+            46,
+            47,
+            50,
+            51
+          ]
+        },
+        "AT+QISDE": {
+          "sections": [
+            40
+          ],
+          "pages": [
+            5,
+            40,
+            41
+          ]
+        },
+        "AT+QISEND": {
+          "sections": [
+            30
+          ],
+          "pages": [
+            5,
+            9,
+            10,
+            18,
+            19,
+            21,
+            26,
+            30,
+            31,
+            32,
+            35,
+            40,
+            41,
+            46,
+            48,
+            51
+          ]
+        },
+        "AT+QISENDEX": {
+          "sections": [
+            34
+          ],
+          "pages": [
+            5,
+            18,
+            19,
+            21,
+            34,
+            46
+          ]
+        },
+        "AT+QISTATE": {
+          "sections": [
+            28
+          ],
+          "pages": [
+            5,
+            28,
+            29,
+            46,
+            48,
+            49,
+            50
+          ]
+        },
+        "AT+QISWTMD": {
+          "sections": [
+            35
+          ],
+          "pages": [
+            5,
+            10,
+            35,
+            36
+          ]
+        },
+        "AT+QNTP": {
+          "sections": [
+            38
+          ],
+          "pages": [
+            5,
+            38,
+            52
+          ]
+        },
+        "AT+QPING": {
+          "sections": [
+            36
+          ],
+          "pages": [
+            5,
+            36,
+            37,
+            51
+          ]
+        },
+        "AT+QPOWD": {
+          "sections": [],
+          "pages": [
+            9
+          ]
+        },
+        "ATO": {
+          "sections": [],
+          "pages": [
+            11
+          ]
+        }
+      }
+    },
+    "quectel-ecx00m-ecx00n-eg810m-audio@1.0": {
+      "sha256": "b8cc15cb78bfcc137edf04173a6b74dbae5fb59932d9c9ce43aafa42a892674d",
+      "commands": {
+        "AT+CLVL": {
+          "sections": [
+            9
+          ],
+          "pages": [
+            5,
+            9
+          ]
+        },
+        "AT+QAUDHSDET": {
+          "sections": [
+            31
+          ],
+          "pages": [
+            5,
+            31,
+            32
+          ]
+        },
+        "AT+QAUDLOOP": {
+          "sections": [
+            11
+          ],
+          "pages": [
+            5,
+            11
+          ]
+        },
+        "AT+QAUDMOD": {
+          "sections": [
+            12
+          ],
+          "pages": [
+            5,
+            12,
+            13
+          ]
+        },
+        "AT+QAUDPLAY": {
+          "sections": [
+            20
+          ],
+          "pages": [
+            5,
+            20,
+            21
+          ]
+        },
+        "AT+QAUDPLAYSPL": {
+          "sections": [
+            21
+          ],
+          "pages": [
+            5,
+            21,
+            22
+          ]
+        },
+        "AT+QAUDRD": {
+          "sections": [
+            18
+          ],
+          "pages": [
+            5,
+            18,
+            20
+          ]
+        },
+        "AT+QAUDSTOP": {
+          "sections": [
+            22
+          ],
+          "pages": [
+            5,
+            22,
+            23
+          ]
+        },
+        "AT+QAUDSW": {
+          "sections": [
+            10
+          ],
+          "pages": [
+            5,
+            10
+          ]
+        },
+        "AT+QAUDUPDATE": {
+          "sections": [
+            24
+          ],
+          "pages": [
+            5,
+            24,
+            25
+          ]
+        },
+        "AT+QCFG": {
+          "sections": [
+            33
+          ],
+          "pages": [
+            5,
+            33,
+            34
+          ]
+        },
+        "AT+QCFG=\"tone/incoming\"": {
+          "sections": [],
+          "pages": [
+            33,
+            34
+          ]
+        },
+        "AT+QDAI": {
+          "sections": [
+            13
+          ],
+          "pages": [
+            5,
+            13,
+            14,
+            15
+          ]
+        },
+        "AT+QDTMFVOL": {
+          "sections": [
+            32
+          ],
+          "pages": [
+            5,
+            32,
+            33
+          ]
+        },
+        "AT+QFUPL": {
+          "sections": [],
+          "pages": [
+            25
+          ]
+        },
+        "AT+QIIC": {
+          "sections": [
+            17
+          ],
+          "pages": [
+            5,
+            17,
+            18
+          ]
+        },
+        "AT+QLDTMF": {
+          "sections": [
+            27
+          ],
+          "pages": [
+            5,
+            27,
+            28
+          ]
+        },
+        "AT+QLTONE": {
+          "sections": [
+            30
+          ],
+          "pages": [
+            5,
+            30,
+            31
+          ]
+        },
+        "AT+QMIC": {
+          "sections": [
+            16
+          ],
+          "pages": [
+            5,
+            16
+          ]
+        },
+        "AT+QPSND": {
+          "sections": [
+            25
+          ],
+          "pages": [
+            5,
+            25,
+            26,
+            27
+          ]
+        },
+        "AT+QSIDET": {
+          "sections": [
+            15
+          ],
+          "pages": [
+            5,
+            15,
+            16
+          ]
+        },
+        "AT+QTONEDET": {
+          "sections": [
+            23
+          ],
+          "pages": [
+            5,
+            23
+          ]
+        },
+        "AT+QWDTMF": {
+          "sections": [
+            28
+          ],
+          "pages": [
+            5,
+            28,
+            29,
+            30
+          ]
+        },
+        "AT+VTD": {
+          "sections": [],
+          "pages": [
+            12
+          ]
+        },
+        "AT+VTS": {
+          "sections": [
+            11
+          ],
+          "pages": [
+            5,
+            11,
+            12
+          ]
+        },
+        "ATD": {
+          "sections": [],
+          "pages": [
+            12
+          ]
+        }
+      }
+    },
+    "quectel-ecx00n-ecx00s-eg915n-camera@1.0": {
+      "sha256": "9164c9ce38e05be44080fe1615590d757530241b7f550c2cbda036ef7305a64f",
+      "commands": {
+        "AT+QCAMAPPVER": {
+          "sections": [
+            12
+          ],
+          "pages": [
+            5,
+            12
+          ]
+        },
+        "AT+QCAMCLOSE": {
+          "sections": [
+            11
+          ],
+          "pages": [
+            5,
+            11
+          ]
+        },
+        "AT+QCAMIDFY": {
+          "sections": [
+            10
+          ],
+          "pages": [
+            5,
+            10,
+            11
+          ]
+        },
+        "AT+QCAMOPEN": {
+          "sections": [
+            9
+          ],
+          "pages": [
+            5,
+            9,
+            11
+          ]
+        }
+      }
+    },
+    "quectel-lte-standard-a-at@1.4": {
+      "sha256": "69791a4bb3fa0ceb6d5f8075b7be17b4a5d17cc16150f07f515065699cbad792",
+      "commands": {
+        "AT": {
+          "sections": [],
+          "pages": [
+            15
+          ]
+        },
+        "AT&C": {
+          "sections": [
+            38
+          ],
+          "pages": [
+            8,
+            38,
+            189,
+            190,
+            191
+          ]
+        },
+        "AT&D": {
+          "sections": [
+            38
+          ],
+          "pages": [
+            8,
+            38,
+            105,
+            189,
+            190,
+            191
+          ]
+        },
+        "AT&F": {
+          "sections": [
+            24,
+            188
+          ],
+          "pages": [
+            7,
+            10,
+            12,
+            24,
+            26,
+            40,
+            41,
+            188
+          ]
+        },
+        "AT&V": {
+          "sections": [
+            25
+          ],
+          "pages": [
+            7,
+            12,
+            25,
+            190
+          ]
+        },
+        "AT&W": {
+          "sections": [
+            26,
+            190
+          ],
+          "pages": [
+            7,
+            10,
+            12,
+            26,
+            27,
+            29,
+            31,
+            38,
+            39,
+            40,
+            41,
+            87,
+            106,
+            168,
+            173,
+            190
+          ]
+        },
+        "AT+CBC": {
+          "sections": [
+            182
+          ],
+          "pages": [
+            5,
+            10,
+            182
+          ]
+        },
+        "AT+CCFC": {
+          "sections": [],
+          "pages": [
+            90
+          ]
+        },
+        "AT+CCLK": {
+          "sections": [
+            180
+          ],
+          "pages": [
+            10,
+            180
+          ]
+        },
+        "AT+CCWA": {
+          "sections": [],
+          "pages": [
+            90
+          ]
+        },
+        "AT+CEER": {
+          "sections": [
+            43,
+            203
+          ],
+          "pages": [
+            8,
+            10,
+            11,
+            12,
+            43,
+            44,
+            177,
+            178,
+            203
+          ]
+        },
+        "AT+CEREG": {
+          "sections": [
+            172
+          ],
+          "pages": [
+            10,
+            172,
+            189,
+            190,
+            191,
+            195
+          ]
+        },
+        "AT+CFUN": {
+          "sections": [
+            32
+          ],
+          "pages": [
+            8,
+            32,
+            33,
+            57,
+            58,
+            178
+          ]
+        },
+        "AT+CGACT": {
+          "sections": [
+            163
+          ],
+          "pages": [
+            10,
+            163,
+            164,
+            166
+          ]
+        },
+        "AT+CGATT": {
+          "sections": [
+            147
+          ],
+          "pages": [
+            10,
+            147,
+            148,
+            169
+          ]
+        },
+        "AT+CGCLASS": {
+          "sections": [
+            167
+          ],
+          "pages": [
+            6,
+            10,
+            167,
+            171
+          ]
+        },
+        "AT+CGDATA": {
+          "sections": [
+            164
+          ],
+          "pages": [
+            10,
+            164,
+            165
+          ]
+        },
+        "AT+CGDCONT": {
+          "sections": [
+            148
+          ],
+          "pages": [
+            10,
+            148,
+            150,
+            151,
+            154,
+            164,
+            165,
+            166
+          ]
+        },
+        "AT+CGEQMIN": {
+          "sections": [
+            159
+          ],
+          "pages": [
+            6,
+            10,
+            159,
+            160
+          ]
+        },
+        "AT+CGEQREQ": {
+          "sections": [
+            155
+          ],
+          "pages": [
+            5,
+            10,
+            155,
+            156,
+            157,
+            158,
+            161,
+            162
+          ]
+        },
+        "AT+CGEREP": {
+          "sections": [
+            169
+          ],
+          "pages": [
+            10,
+            169,
+            170,
+            171,
+            189,
+            196,
+            197
+          ]
+        },
+        "AT+CGMI": {
+          "sections": [
+            20
+          ],
+          "pages": [
+            7,
+            19,
+            20
+          ]
+        },
+        "AT+CGMM": {
+          "sections": [
+            21
+          ],
+          "pages": [
+            7,
+            19,
+            21
+          ]
+        },
+        "AT+CGMR": {
+          "sections": [
+            21
+          ],
+          "pages": [
+            7,
+            20,
+            21
+          ]
+        },
+        "AT+CGPADDR": {
+          "sections": [
+            165
+          ],
+          "pages": [
+            10,
+            149,
+            165,
+            166
+          ]
+        },
+        "AT+CGQMIN": {
+          "sections": [
+            153
+          ],
+          "pages": [
+            5,
+            10,
+            153
+          ]
+        },
+        "AT+CGQREQ": {
+          "sections": [
+            150
+          ],
+          "pages": [
+            5,
+            10,
+            150
+          ]
+        },
+        "AT+CGREG": {
+          "sections": [
+            168
+          ],
+          "pages": [
+            10,
+            168,
+            169,
+            189,
+            190,
+            191,
+            195
+          ]
+        },
+        "AT+CGSMS": {
+          "sections": [
+            171
+          ],
+          "pages": [
+            4,
+            6,
+            10,
+            171
+          ]
+        },
+        "AT+CGSN": {
+          "sections": [
+            23
+          ],
+          "pages": [
+            6,
+            7,
+            22,
+            23
+          ]
+        },
+        "AT+CHUP": {
+          "sections": [
+            104
+          ],
+          "pages": [
+            5,
+            9,
+            103,
+            104
+          ]
+        },
+        "AT+CIMI": {
+          "sections": [
+            70
+          ],
+          "pages": [
+            8,
+            70
+          ]
+        },
+        "AT+CLCC": {
+          "sections": [
+            107
+          ],
+          "pages": [
+            5,
+            9,
+            43,
+            100,
+            101,
+            107,
+            108
+          ]
+        },
+        "AT+CLCK": {
+          "sections": [
+            71
+          ],
+          "pages": [
+            8,
+            71,
+            72,
+            75
+          ]
+        },
+        "AT+CMEE": {
+          "sections": [
+            33
+          ],
+          "pages": [
+            8,
+            33,
+            34,
+            189,
+            191
+          ]
+        },
+        "AT+CMGD": {
+          "sections": [
+            123
+          ],
+          "pages": [
+            9,
+            123
+          ]
+        },
+        "AT+CMGF": {
+          "sections": [
+            119
+          ],
+          "pages": [
+            9,
+            119,
+            120,
+            124,
+            126,
+            127,
+            128,
+            129,
+            130,
+            131,
+            133,
+            134,
+            135,
+            136,
+            139,
+            142,
+            143,
+            144,
+            145,
+            189,
+            197
+          ]
+        },
+        "AT+CMGL": {
+          "sections": [
+            124
+          ],
+          "pages": [
+            6,
+            9,
+            124,
+            125,
+            127
+          ]
+        },
+        "AT+CMGR": {
+          "sections": [
+            127
+          ],
+          "pages": [
+            9,
+            127,
+            130,
+            141,
+            142,
+            144,
+            145
+          ]
+        },
+        "AT+CMGS": {
+          "sections": [
+            130
+          ],
+          "pages": [
+            10,
+            130,
+            131,
+            132,
+            133,
+            143
+          ]
+        },
+        "AT+CMGW": {
+          "sections": [
+            133
+          ],
+          "pages": [
+            10,
+            133,
+            134,
+            136
+          ]
+        },
+        "AT+CMMS": {
+          "sections": [
+            132
+          ],
+          "pages": [
+            10,
+            132,
+            189
+          ]
+        },
+        "AT+CMSS": {
+          "sections": [
+            135
+          ],
+          "pages": [
+            10,
+            132,
+            135,
+            136
+          ]
+        },
+        "AT+CNMA": {
+          "sections": [
+            136
+          ],
+          "pages": [
+            10,
+            136,
+            137
+          ]
+        },
+        "AT+CNMI": {
+          "sections": [
+            138
+          ],
+          "pages": [
+            10,
+            122,
+            136,
+            137,
+            138,
+            140,
+            189,
+            195,
+            196
+          ]
+        },
+        "AT+CNUM": {
+          "sections": [
+            111
+          ],
+          "pages": [
+            9,
+            111
+          ]
+        },
+        "AT+COLP": {
+          "sections": [
+            102
+          ],
+          "pages": [
+            5,
+            9,
+            101,
+            102,
+            103,
+            189,
+            196
+          ]
+        },
+        "AT+COPN": {
+          "sections": [
+            91
+          ],
+          "pages": [
+            5,
+            9,
+            91,
+            92
+          ]
+        },
+        "AT+COPS": {
+          "sections": [
+            85
+          ],
+          "pages": [
+            5,
+            9,
+            32,
+            33,
+            85,
+            86,
+            87,
+            91,
+            92
+          ]
+        },
+        "AT+CPAS": {
+          "sections": [
+            42
+          ],
+          "pages": [
+            5,
+            8,
+            42,
+            43
+          ]
+        },
+        "AT+CPBF": {
+          "sections": [
+            112
+          ],
+          "pages": [
+            5,
+            9,
+            112
+          ]
+        },
+        "AT+CPBR": {
+          "sections": [
+            113
+          ],
+          "pages": [
+            5,
+            9,
+            113,
+            116
+          ]
+        },
+        "AT+CPBS": {
+          "sections": [
+            114
+          ],
+          "pages": [
+            5,
+            9,
+            112,
+            113,
+            114,
+            115,
+            189
+          ]
+        },
+        "AT+CPBW": {
+          "sections": [
+            115
+          ],
+          "pages": [
+            4,
+            5,
+            9,
+            103,
+            115,
+            116,
+            117
+          ]
+        },
+        "AT+CPIN": {
+          "sections": [
+            73
+          ],
+          "pages": [
+            8,
+            33,
+            34,
+            73,
+            74,
+            76
+          ]
+        },
+        "AT+CPMS": {
+          "sections": [
+            121
+          ],
+          "pages": [
+            9,
+            121,
+            122,
+            138,
+            189
+          ]
+        },
+        "AT+CPOL": {
+          "sections": [
+            90
+          ],
+          "pages": [
+            5,
+            9,
+            90
+          ]
+        },
+        "AT+CPWD": {
+          "sections": [
+            75
+          ],
+          "pages": [
+            8,
+            75,
+            76
+          ]
+        },
+        "AT+CREG": {
+          "sections": [
+            87
+          ],
+          "pages": [
+            9,
+            87,
+            88,
+            189,
+            190,
+            191,
+            195
+          ]
+        },
+        "AT+CRSM": {
+          "sections": [
+            77
+          ],
+          "pages": [
+            9,
+            77
+          ]
+        },
+        "AT+CSCA": {
+          "sections": [
+            120
+          ],
+          "pages": [
+            9,
+            120,
+            121
+          ]
+        },
+        "AT+CSCB": {
+          "sections": [
+            140
+          ],
+          "pages": [
+            10,
+            139,
+            140,
+            189
+          ]
+        },
+        "AT+CSCS": {
+          "sections": [
+            34
+          ],
+          "pages": [
+            8,
+            12,
+            16,
+            34,
+            35,
+            77,
+            78,
+            111,
+            112,
+            114,
+            116,
+            119,
+            121,
+            125,
+            126,
+            129,
+            131,
+            133,
+            134,
+            135,
+            136,
+            139,
+            144,
+            189,
+            197,
+            198,
+            200,
+            201,
+            203
+          ]
+        },
+        "AT+CSDH": {
+          "sections": [
+            141
+          ],
+          "pages": [
+            10,
+            130,
+            141,
+            189
+          ]
+        },
+        "AT+CSIM": {
+          "sections": [
+            76
+          ],
+          "pages": [
+            8,
+            76
+          ]
+        },
+        "AT+CSMP": {
+          "sections": [
+            142
+          ],
+          "pages": [
+            6,
+            10,
+            142,
+            189,
+            197
+          ]
+        },
+        "AT+CSMS": {
+          "sections": [
+            118
+          ],
+          "pages": [
+            9,
+            118,
+            119,
+            137,
+            189
+          ]
+        },
+        "AT+CSQ": {
+          "sections": [
+            88
+          ],
+          "pages": [
+            9,
+            28,
+            66,
+            88,
+            89,
+            90
+          ]
+        },
+        "AT+CTZR": {
+          "sections": [
+            93
+          ],
+          "pages": [
+            9,
+            93,
+            94,
+            189,
+            195
+          ]
+        },
+        "AT+CTZU": {
+          "sections": [
+            92
+          ],
+          "pages": [
+            9,
+            92,
+            93
+          ]
+        },
+        "AT+GMI": {
+          "sections": [
+            19
+          ],
+          "pages": [
+            7,
+            19,
+            20
+          ]
+        },
+        "AT+GMM": {
+          "sections": [
+            19
+          ],
+          "pages": [
+            7,
+            19,
+            21
+          ]
+        },
+        "AT+GMR": {
+          "sections": [
+            20
+          ],
+          "pages": [
+            7,
+            20,
+            21
+          ]
+        },
+        "AT+GSN": {
+          "sections": [
+            22
+          ],
+          "pages": [
+            6,
+            7,
+            22,
+            23
+          ]
+        },
+        "AT+IFC": {
+          "sections": [
+            39,
+            40
+          ],
+          "pages": [
+            8,
+            39,
+            40,
+            189,
+            190,
+            191
+          ]
+        },
+        "AT+IPR": {
+          "sections": [
+            40,
+            41
+          ],
+          "pages": [
+            4,
+            8,
+            40,
+            41,
+            190
+          ]
+        },
+        "AT+QADC": {
+          "sections": [
+            183
+          ],
+          "pages": [
+            5,
+            6,
+            10,
+            183
+          ]
+        },
+        "AT+QAUGDCNT": {
+          "sections": [
+            175
+          ],
+          "pages": [
+            10,
+            174,
+            175
+          ]
+        },
+        "AT+QCCID": {
+          "sections": [
+            78
+          ],
+          "pages": [
+            9,
+            78
+          ]
+        },
+        "AT+QCEERCATCFG": {
+          "sections": [
+            177
+          ],
+          "pages": [
+            5,
+            10,
+            177,
+            178
+          ]
+        },
+        "AT+QCELL": {
+          "sections": [],
+          "pages": [
+            4
+          ]
+        },
+        "AT+QCFG": {
+          "sections": [
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            52,
+            53,
+            55,
+            56,
+            58,
+            59,
+            60,
+            61,
+            62,
+            63,
+            64,
+            65
+          ],
+          "pages": [
+            5,
+            6,
+            8,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58,
+            59,
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            196
+          ]
+        },
+        "AT+QCFG=\"airplanecontrol\"": {
+          "sections": [
+            56
+          ],
+          "pages": [
+            8,
+            56,
+            57,
+            58
+          ]
+        },
+        "AT+QCFG=\"band\"": {
+          "sections": [
+            50
+          ],
+          "pages": [
+            5,
+            8,
+            50,
+            51
+          ]
+        },
+        "AT+QCFG=\"bip\"": {
+          "sections": [
+            64
+          ],
+          "pages": [
+            6,
+            8,
+            64
+          ]
+        },
+        "AT+QCFG=\"fota/times\"": {
+          "sections": [
+            63
+          ],
+          "pages": [
+            5,
+            8,
+            63
+          ]
+        },
+        "AT+QCFG=\"gprsattach\"": {
+          "sections": [
+            45
+          ],
+          "pages": [
+            5,
+            8,
+            45
+          ]
+        },
+        "AT+QCFG=\"ims\"": {
+          "sections": [
+            62
+          ],
+          "pages": [
+            5,
+            8,
+            62,
+            63
+          ]
+        },
+        "AT+QCFG=\"nat\"": {
+          "sections": [
+            61
+          ],
+          "pages": [
+            8,
+            61,
+            62
+          ]
+        },
+        "AT+QCFG=\"nwscanmode\"": {
+          "sections": [
+            46
+          ],
+          "pages": [
+            5,
+            8,
+            46
+          ]
+        },
+        "AT+QCFG=\"nwscanseq\"": {
+          "sections": [
+            47
+          ],
+          "pages": [
+            5,
+            8,
+            47
+          ]
+        },
+        "AT+QCFG=\"ppp/termframe\"": {
+          "sections": [
+            55
+          ],
+          "pages": [
+            8,
+            55,
+            56
+          ]
+        },
+        "AT+QCFG=\"risignaltype\"": {
+          "sections": [
+            59
+          ],
+          "pages": [
+            8,
+            59,
+            60
+          ]
+        },
+        "AT+QCFG=\"roamserviceex\"": {
+          "sections": [
+            48
+          ],
+          "pages": [
+            5,
+            6,
+            8,
+            48
+          ]
+        },
+        "AT+QCFG=\"servicedomain\"": {
+          "sections": [
+            49
+          ],
+          "pages": [
+            5,
+            8,
+            49
+          ]
+        },
+        "AT+QCFG=\"sleepind/drx\"": {
+          "sections": [
+            65
+          ],
+          "pages": [
+            6,
+            8,
+            65
+          ]
+        },
+        "AT+QCFG=\"uart2ipr\"": {
+          "sections": [],
+          "pages": [
+            60
+          ]
+        },
+        "AT+QCFG=\"urc/cache\"": {
+          "sections": [
+            53
+          ],
+          "pages": [
+            6,
+            8,
+            53,
+            54,
+            55
+          ]
+        },
+        "AT+QCFG=\"urc/ri/other\"": {
+          "sections": [
+            52
+          ],
+          "pages": [
+            8,
+            52
+          ]
+        },
+        "AT+QCFG=\"urc/ri/ring\"": {
+          "sections": [
+            58
+          ],
+          "pages": [
+            8,
+            58
+          ]
+        },
+        "AT+QCFG=\"urcdelay\"": {
+          "sections": [
+            52
+          ],
+          "pages": [
+            8,
+            52
+          ]
+        },
+        "AT+QCFG=\"usbnet\"": {
+          "sections": [
+            55
+          ],
+          "pages": [
+            8,
+            55
+          ]
+        },
+        "AT+QCMGR": {
+          "sections": [
+            144,
+            146
+          ],
+          "pages": [
+            10,
+            144,
+            145,
+            146
+          ]
+        },
+        "AT+QCMGS": {
+          "sections": [
+            143,
+            144
+          ],
+          "pages": [
+            10,
+            143,
+            144,
+            146
+          ]
+        },
+        "AT+QDSIM": {
+          "sections": [
+            83
+          ],
+          "pages": [
+            5,
+            9,
+            83,
+            84
+          ]
+        },
+        "AT+QGDCNT": {
+          "sections": [
+            173
+          ],
+          "pages": [
+            10,
+            173,
+            174,
+            175
+          ]
+        },
+        "AT+QINDCFG": {
+          "sections": [
+            66
+          ],
+          "pages": [
+            4,
+            8,
+            66,
+            196
+          ]
+        },
+        "AT+QINISTAT": {
+          "sections": [
+            80
+          ],
+          "pages": [
+            9,
+            80
+          ]
+        },
+        "AT+QLTS": {
+          "sections": [
+            95
+          ],
+          "pages": [
+            9,
+            95,
+            96
+          ]
+        },
+        "AT+QNETDEVCTL": {
+          "sections": [
+            176
+          ],
+          "pages": [
+            10,
+            176,
+            177,
+            197
+          ]
+        },
+        "AT+QNWCFG": {
+          "sections": [
+            68
+          ],
+          "pages": [
+            6,
+            8,
+            68,
+            69
+          ]
+        },
+        "AT+QNWCFG=\"lte_band_priority\"": {
+          "sections": [
+            68
+          ],
+          "pages": [
+            6,
+            8,
+            68,
+            69
+          ]
+        },
+        "AT+QNWINFO": {
+          "sections": [
+            96
+          ],
+          "pages": [
+            9,
+            96,
+            97
+          ]
+        },
+        "AT+QPINC": {
+          "sections": [
+            79
+          ],
+          "pages": [
+            9,
+            79
+          ]
+        },
+        "AT+QPOWD": {
+          "sections": [
+            179
+          ],
+          "pages": [
+            10,
+            17,
+            179,
+            196
+          ]
+        },
+        "AT+QPPPDROP": {
+          "sections": [
+            37
+          ],
+          "pages": [
+            5,
+            8,
+            37,
+            56
+          ]
+        },
+        "AT+QSCLK": {
+          "sections": [
+            181
+          ],
+          "pages": [
+            6,
+            10,
+            181
+          ]
+        },
+        "AT+QSIMDET": {
+          "sections": [
+            80
+          ],
+          "pages": [
+            9,
+            80,
+            81,
+            82
+          ]
+        },
+        "AT+QSIMSTAT": {
+          "sections": [
+            82
+          ],
+          "pages": [
+            9,
+            82,
+            83,
+            196
+          ]
+        },
+        "AT+QURCCFG": {
+          "sections": [
+            35
+          ],
+          "pages": [
+            6,
+            8,
+            35,
+            36,
+            60
+          ]
+        },
+        "ATA": {
+          "sections": [
+            99,
+            100
+          ],
+          "pages": [
+            9,
+            99,
+            100,
+            195
+          ]
+        },
+        "ATD": {
+          "sections": [
+            100
+          ],
+          "pages": [
+            5,
+            9,
+            100,
+            101,
+            103,
+            108,
+            109
+          ]
+        },
+        "ATE": {
+          "sections": [
+            29
+          ],
+          "pages": [
+            7,
+            14,
+            29,
+            188,
+            190
+          ]
+        },
+        "ATH": {
+          "sections": [
+            103
+          ],
+          "pages": [
+            9,
+            101,
+            103,
+            104,
+            109
+          ]
+        },
+        "ATI": {
+          "sections": [
+            18
+          ],
+          "pages": [
+            7,
+            18
+          ]
+        },
+        "ATO": {
+          "sections": [
+            105
+          ],
+          "pages": [
+            9,
+            105
+          ]
+        },
+        "ATQ": {
+          "sections": [
+            27
+          ],
+          "pages": [
+            7,
+            27,
+            188,
+            190
+          ]
+        },
+        "ATS": {
+          "sections": [],
+          "pages": [
+            14
+          ]
+        },
+        "ATS0": {
+          "sections": [
+            106
+          ],
+          "pages": [
+            9,
+            106,
+            188,
+            190
+          ]
+        },
+        "ATS3": {
+          "sections": [
+            29
+          ],
+          "pages": [
+            7,
+            29,
+            30,
+            188
+          ]
+        },
+        "ATS4": {
+          "sections": [
+            30
+          ],
+          "pages": [
+            7,
+            29,
+            30,
+            188
+          ]
+        },
+        "ATS5": {
+          "sections": [
+            30
+          ],
+          "pages": [
+            7,
+            30,
+            188
+          ]
+        },
+        "ATV": {
+          "sections": [
+            27
+          ],
+          "pages": [
+            7,
+            12,
+            27,
+            28,
+            37,
+            188,
+            190,
+            191,
+            196
+          ]
+        },
+        "ATX": {
+          "sections": [
+            31
+          ],
+          "pages": [
+            8,
+            31,
+            99,
+            100,
+            101,
+            105,
+            189,
+            190,
+            191
+          ]
+        },
+        "ATZ": {
+          "sections": [
+            26,
+            190
+          ],
+          "pages": [
+            7,
+            10,
+            12,
+            26,
+            40,
+            41,
+            190
+          ]
+        },
+        "AT^DSCI": {
+          "sections": [
+            108
+          ],
+          "pages": [
+            5,
+            9,
+            108,
+            109,
+            196
+          ]
+        }
+      }
+    },
+    "quectel-lte-standard-a-audio@1.3": {
+      "sha256": "e9f58e140421de01f3ce101a8fc1de133204dd5c89c32b0cd2dbcf25300e2656",
+      "commands": {
+        "AT+CLVL": {
+          "sections": [
+            10
+          ],
+          "pages": [
+            6,
+            10
+          ]
+        },
+        "AT+QAUDHSDET": {
+          "sections": [
+            37
+          ],
+          "pages": [
+            6,
+            37
+          ]
+        },
+        "AT+QAUDLOOP": {
+          "sections": [
+            12
+          ],
+          "pages": [
+            6,
+            12
+          ]
+        },
+        "AT+QAUDMOD": {
+          "sections": [
+            14
+          ],
+          "pages": [
+            6,
+            14
+          ]
+        },
+        "AT+QAUDPLAY": {
+          "sections": [
+            26
+          ],
+          "pages": [
+            5,
+            6,
+            26,
+            27
+          ]
+        },
+        "AT+QAUDPLAYSPL": {
+          "sections": [
+            27
+          ],
+          "pages": [
+            5,
+            6,
+            27
+          ]
+        },
+        "AT+QAUDRD": {
+          "sections": [
+            24
+          ],
+          "pages": [
+            6,
+            24,
+            25
+          ]
+        },
+        "AT+QAUDSTOP": {
+          "sections": [
+            28
+          ],
+          "pages": [
+            6,
+            28
+          ]
+        },
+        "AT+QAUDSW": {
+          "sections": [
+            11
+          ],
+          "pages": [
+            6,
+            11
+          ]
+        },
+        "AT+QAUDUPDATE": {
+          "sections": [
+            30
+          ],
+          "pages": [
+            5,
+            6,
+            30,
+            31
+          ]
+        },
+        "AT+QCFG": {
+          "sections": [
+            39
+          ],
+          "pages": [
+            5,
+            6,
+            39,
+            40
+          ]
+        },
+        "AT+QCFG=\"tone/incoming\"": {
+          "sections": [
+            39
+          ],
+          "pages": [
+            5,
+            6,
+            39,
+            40
+          ]
+        },
+        "AT+QDAI": {
+          "sections": [
+            14
+          ],
+          "pages": [
+            4,
+            6,
+            14,
+            15,
+            16
+          ]
+        },
+        "AT+QDTMFVOL": {
+          "sections": [
+            38
+          ],
+          "pages": [
+            6,
+            38
+          ]
+        },
+        "AT+QFUPL": {
+          "sections": [],
+          "pages": [
+            31
+          ]
+        },
+        "AT+QIIC": {
+          "sections": [
+            18
+          ],
+          "pages": [
+            5,
+            6,
+            18,
+            19
+          ]
+        },
+        "AT+QLDTMF": {
+          "sections": [
+            33
+          ],
+          "pages": [
+            4,
+            6,
+            33,
+            34
+          ]
+        },
+        "AT+QLTONE": {
+          "sections": [
+            36
+          ],
+          "pages": [
+            4,
+            6,
+            36,
+            37
+          ]
+        },
+        "AT+QMIC": {
+          "sections": [
+            17
+          ],
+          "pages": [
+            6,
+            17
+          ]
+        },
+        "AT+QPSND": {
+          "sections": [
+            31
+          ],
+          "pages": [
+            6,
+            31,
+            32
+          ]
+        },
+        "AT+QSIDET": {
+          "sections": [
+            16
+          ],
+          "pages": [
+            4,
+            6,
+            16,
+            17
+          ]
+        },
+        "AT+QTONEDET": {
+          "sections": [
+            29
+          ],
+          "pages": [
+            6,
+            29
+          ]
+        },
+        "AT+QTTS": {
+          "sections": [
+            19
+          ],
+          "pages": [
+            6,
+            19,
+            20,
+            21
+          ]
+        },
+        "AT+QTTSETUP": {
+          "sections": [
+            21
+          ],
+          "pages": [
+            6,
+            21,
+            22
+          ]
+        },
+        "AT+QWDTMF": {
+          "sections": [
+            34
+          ],
+          "pages": [
+            5,
+            6,
+            34,
+            35
+          ]
+        },
+        "AT+QWSTMF": {
+          "sections": [],
+          "pages": [
+            4
+          ]
+        },
+        "AT+QWTTS": {
+          "sections": [
+            22
+          ],
+          "pages": [
+            6,
+            20,
+            22,
+            23,
+            24
+          ]
+        },
+        "AT+VTD": {
+          "sections": [],
+          "pages": [
+            4,
+            13
+          ]
+        },
+        "AT+VTS": {
+          "sections": [
+            12
+          ],
+          "pages": [
+            4,
+            6,
+            12,
+            13
+          ]
+        },
+        "ATD": {
+          "sections": [],
+          "pages": [
+            13
+          ]
+        }
+      }
+    },
+    "quectel-lte-standard-a-dfota@1.5": {
+      "sha256": "c167657a0a6818a9ee479bee5c60ea4e126ae68bf58d800fdd9af3ade0fb66a5",
+      "commands": {
+        "AT+IFC": {
+          "sections": [],
+          "pages": [
+            22
+          ]
+        },
+        "AT+QCFG": {
+          "sections": [],
+          "pages": [
+            19,
+            20,
+            22,
+            23,
+            24
+          ]
+        },
+        "AT+QCFG=\"fota/cid\"": {
+          "sections": [],
+          "pages": [
+            19,
+            20,
+            22
+          ]
+        },
+        "AT+QCFG=\"usbifc\"": {
+          "sections": [],
+          "pages": [
+            23,
+            24
+          ]
+        },
+        "AT+QFLDS": {
+          "sections": [],
+          "pages": [
+            13
+          ]
+        },
+        "AT+QFOTADL": {
+          "sections": [
+            6,
+            17,
+            18,
+            20,
+            22,
+            25
+          ],
+          "pages": [
+            4,
+            5,
+            6,
+            12,
+            13,
+            14,
+            15,
+            17,
+            18,
+            20,
+            22,
+            23,
+            24,
+            25,
+            27,
+            28,
+            29
+          ]
+        },
+        "AT+QIACT": {
+          "sections": [],
+          "pages": [
+            20,
+            22
+          ]
+        },
+        "AT+QICSGP": {
+          "sections": [],
+          "pages": [
+            19,
+            21
+          ]
+        },
+        "ATI": {
+          "sections": [],
+          "pages": [
+            13
+          ]
+        }
+      }
+    },
+    "quectel-lte-standard-a-file@1.7": {
+      "sha256": "3ca0c671c3a9d30eae9b9516e548bdb857fb5f0adc467efd600f01e02f0bb344",
+      "commands": {
+        "AT&D": {
+          "sections": [],
+          "pages": [
+            10
+          ]
+        },
+        "AT+QFCLOSE": {
+          "sections": [
+            22
+          ],
+          "pages": [
+            6,
+            9,
+            15,
+            18,
+            22,
+            26,
+            27
+          ]
+        },
+        "AT+QFDEL": {
+          "sections": [
+            9,
+            15
+          ],
+          "pages": [
+            5,
+            6,
+            9,
+            15,
+            16
+          ]
+        },
+        "AT+QFDWL": {
+          "sections": [
+            17
+          ],
+          "pages": [
+            5,
+            6,
+            9,
+            10,
+            17,
+            26
+          ]
+        },
+        "AT+QFLDS": {
+          "sections": [
+            9,
+            12,
+            13
+          ],
+          "pages": [
+            5,
+            6,
+            9,
+            12,
+            13,
+            20
+          ]
+        },
+        "AT+QFLST": {
+          "sections": [
+            9,
+            13
+          ],
+          "pages": [
+            5,
+            6,
+            9,
+            13,
+            14,
+            15
+          ]
+        },
+        "AT+QFMD5": {
+          "sections": [
+            24
+          ],
+          "pages": [
+            4,
+            5,
+            6,
+            24
+          ]
+        },
+        "AT+QFOPEN": {
+          "sections": [
+            18
+          ],
+          "pages": [
+            5,
+            6,
+            9,
+            18,
+            22,
+            26
+          ]
+        },
+        "AT+QFPOSITION": {
+          "sections": [
+            22
+          ],
+          "pages": [
+            6,
+            9,
+            18,
+            21,
+            22
+          ]
+        },
+        "AT+QFREAD": {
+          "sections": [
+            19
+          ],
+          "pages": [
+            5,
+            6,
+            9,
+            10,
+            18,
+            19,
+            21,
+            26,
+            27
+          ]
+        },
+        "AT+QFSEEK": {
+          "sections": [
+            21
+          ],
+          "pages": [
+            5,
+            6,
+            9,
+            18,
+            21,
+            26,
+            27
+          ]
+        },
+        "AT+QFSIZE": {
+          "sections": [
+            23
+          ],
+          "pages": [
+            4,
+            6,
+            23
+          ]
+        },
+        "AT+QFUPL": {
+          "sections": [
+            16
+          ],
+          "pages": [
+            5,
+            6,
+            9,
+            10,
+            16,
+            17,
+            25
+          ]
+        },
+        "AT+QFWRITE": {
+          "sections": [
+            20
+          ],
+          "pages": [
+            5,
+            6,
+            9,
+            10,
+            15,
+            18,
+            20,
+            21,
+            26
+          ]
+        },
+        "ATO": {
+          "sections": [],
+          "pages": [
+            10
+          ]
+        }
+      }
+    },
+    "quectel-lte-standard-a-ftp@1.6": {
+      "sha256": "4db785f5db82c248d89aa09dafa9965145733cffb6b0c961d80a00a24f3ac5af",
+      "commands": {
+        "AT&D": {
+          "sections": [],
+          "pages": [
+            12
+          ]
+        },
+        "AT+CGACT": {
+          "sections": [],
+          "pages": [
+            46
+          ]
+        },
+        "AT+CGATT": {
+          "sections": [],
+          "pages": [
+            46
+          ]
+        },
+        "AT+CGEQMIN": {
+          "sections": [],
+          "pages": [
+            11
+          ]
+        },
+        "AT+CGEQREQ": {
+          "sections": [],
+          "pages": [
+            11
+          ]
+        },
+        "AT+CGQMIN": {
+          "sections": [],
+          "pages": [
+            11
+          ]
+        },
+        "AT+CGQREQ": {
+          "sections": [],
+          "pages": [
+            11
+          ]
+        },
+        "AT+CGREG": {
+          "sections": [],
+          "pages": [
+            46
+          ]
+        },
+        "AT+CPIN": {
+          "sections": [],
+          "pages": [
+            46
+          ]
+        },
+        "AT+QFDEL": {
+          "sections": [],
+          "pages": [
+            12,
+            21,
+            22
+          ]
+        },
+        "AT+QFLST": {
+          "sections": [],
+          "pages": [
+            42,
+            43,
+            44,
+            45
+          ]
+        },
+        "AT+QFREAD": {
+          "sections": [],
+          "pages": [
+            24,
+            30,
+            31,
+            33
+          ]
+        },
+        "AT+QFTPCFG": {
+          "sections": [
+            14
+          ],
+          "pages": [
+            4,
+            5,
+            6,
+            11,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38
+          ]
+        },
+        "AT+QFTPCLOSE": {
+          "sections": [
+            36
+          ],
+          "pages": [
+            6,
+            12,
+            36,
+            45
+          ]
+        },
+        "AT+QFTPCWD": {
+          "sections": [
+            19
+          ],
+          "pages": [
+            6,
+            12,
+            19,
+            20,
+            30,
+            31,
+            33,
+            39,
+            40,
+            41,
+            43
+          ]
+        },
+        "AT+QFTPDEL": {
+          "sections": [
+            26
+          ],
+          "pages": [
+            6,
+            12,
+            26,
+            40
+          ]
+        },
+        "AT+QFTPGET": {
+          "sections": [
+            23
+          ],
+          "pages": [
+            6,
+            12,
+            13,
+            23,
+            24,
+            25,
+            35,
+            43,
+            44,
+            45
+          ]
+        },
+        "AT+QFTPLEN": {
+          "sections": [
+            35
+          ],
+          "pages": [
+            6,
+            12,
+            35,
+            41,
+            43,
+            45
+          ]
+        },
+        "AT+QFTPLIST": {
+          "sections": [
+            29
+          ],
+          "pages": [
+            6,
+            12,
+            13,
+            29,
+            30,
+            35,
+            40
+          ]
+        },
+        "AT+QFTPMDTM": {
+          "sections": [
+            33
+          ],
+          "pages": [
+            6,
+            12,
+            33,
+            40
+          ]
+        },
+        "AT+QFTPMKDIR": {
+          "sections": [
+            27
+          ],
+          "pages": [
+            6,
+            12,
+            27,
+            39
+          ]
+        },
+        "AT+QFTPMLSD": {
+          "sections": [
+            32
+          ],
+          "pages": [
+            6,
+            12,
+            32,
+            33,
+            40,
+            41
+          ]
+        },
+        "AT+QFTPNLIST": {
+          "sections": [],
+          "pages": [
+            30
+          ]
+        },
+        "AT+QFTPNLST": {
+          "sections": [
+            30
+          ],
+          "pages": [
+            6,
+            12,
+            13,
+            30,
+            31,
+            35,
+            40
+          ]
+        },
+        "AT+QFTPOPEN": {
+          "sections": [
+            18
+          ],
+          "pages": [
+            6,
+            12,
+            17,
+            18,
+            19,
+            37,
+            38,
+            46
+          ]
+        },
+        "AT+QFTPPUT": {
+          "sections": [
+            21
+          ],
+          "pages": [
+            6,
+            12,
+            13,
+            17,
+            21,
+            22,
+            23,
+            35,
+            41,
+            42,
+            43
+          ]
+        },
+        "AT+QFTPPWD": {
+          "sections": [
+            20
+          ],
+          "pages": [
+            6,
+            20,
+            39
+          ]
+        },
+        "AT+QFTPRENAME": {
+          "sections": [
+            34
+          ],
+          "pages": [
+            6,
+            12,
+            34,
+            39
+          ]
+        },
+        "AT+QFTPRMDIR": {
+          "sections": [
+            28
+          ],
+          "pages": [
+            6,
+            12,
+            28,
+            39
+          ]
+        },
+        "AT+QFTPSIZE": {
+          "sections": [
+            25
+          ],
+          "pages": [
+            6,
+            12,
+            25,
+            39,
+            41,
+            42,
+            43
+          ]
+        },
+        "AT+QFTPSTAT": {
+          "sections": [
+            35
+          ],
+          "pages": [
+            6,
+            35,
+            41
+          ]
+        },
+        "AT+QFUPL": {
+          "sections": [],
+          "pages": [
+            12,
+            21,
+            42
+          ]
+        },
+        "AT+QIACT": {
+          "sections": [],
+          "pages": [
+            11,
+            17,
+            18,
+            37,
+            38,
+            46
+          ]
+        },
+        "AT+QICSGP": {
+          "sections": [],
+          "pages": [
+            11,
+            37,
+            38,
+            46
+          ]
+        },
+        "AT+QIDEACT": {
+          "sections": [],
+          "pages": [
+            12,
+            45
+          ]
+        },
+        "AT+QSSLCFG": {
+          "sections": [],
+          "pages": [
+            11,
+            18,
+            38
+          ]
+        },
+        "AT+QSSLCFG=\"ciphersuite\"": {
+          "sections": [],
+          "pages": [
+            38
+          ]
+        },
+        "AT+QSSLCFG=\"seclevel\"": {
+          "sections": [],
+          "pages": [
+            38
+          ]
+        },
+        "AT+QSSLCFG=\"sslversion\"": {
+          "sections": [],
+          "pages": [
+            38
+          ]
+        },
+        "ATO": {
+          "sections": [],
+          "pages": [
+            13
+          ]
+        }
+      }
+    },
+    "quectel-lte-standard-a-http@1.7": {
+      "sha256": "74bf8c8f0bf8cb1256d5219294102434a44783d199567bd0a3196470cc5f3c82",
+      "commands": {
+        "AT&D": {
+          "sections": [],
+          "pages": [
+            11
+          ]
+        },
+        "AT+CFUN": {
+          "sections": [],
+          "pages": [
+            28,
+            29,
+            30,
+            31,
+            33,
+            35
+          ]
+        },
+        "AT+CGACT": {
+          "sections": [],
+          "pages": [
+            37
+          ]
+        },
+        "AT+CGATT": {
+          "sections": [],
+          "pages": [
+            37
+          ]
+        },
+        "AT+CGREG": {
+          "sections": [],
+          "pages": [
+            37
+          ]
+        },
+        "AT+CPIN": {
+          "sections": [],
+          "pages": [
+            37
+          ]
+        },
+        "AT+QFUPL": {
+          "sections": [],
+          "pages": [
+            33,
+            34,
+            35
+          ]
+        },
+        "AT+QHTTPCFG": {
+          "sections": [
+            14
+          ],
+          "pages": [
+            4,
+            6,
+            10,
+            11,
+            14,
+            15,
+            16,
+            17,
+            19,
+            20,
+            21,
+            23,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            35
+          ]
+        },
+        "AT+QHTTPCFG=\"closed/ind\"": {
+          "sections": [],
+          "pages": [
+            16
+          ]
+        },
+        "AT+QHTTPCFG=\"contenttype\"": {
+          "sections": [],
+          "pages": [
+            16
+          ]
+        },
+        "AT+QHTTPCFG=\"contextid\"": {
+          "sections": [],
+          "pages": [
+            15,
+            28,
+            29,
+            30,
+            31,
+            33,
+            35
+          ]
+        },
+        "AT+QHTTPCFG=\"reqheader/add\"": {
+          "sections": [],
+          "pages": [
+            16
+          ]
+        },
+        "AT+QHTTPCFG=\"requestheader\"": {
+          "sections": [],
+          "pages": [
+            15,
+            19,
+            20,
+            21,
+            23
+          ]
+        },
+        "AT+QHTTPCFG=\"responseheader\"": {
+          "sections": [],
+          "pages": [
+            15,
+            28,
+            31
+          ]
+        },
+        "AT+QHTTPCFG=\"rspout/auto\"": {
+          "sections": [],
+          "pages": [
+            16
+          ]
+        },
+        "AT+QHTTPCFG=\"sslctxid\"": {
+          "sections": [],
+          "pages": [
+            15,
+            32,
+            33,
+            35
+          ]
+        },
+        "AT+QHTTPGET": {
+          "sections": [
+            19
+          ],
+          "pages": [
+            6,
+            10,
+            19,
+            28,
+            32,
+            37,
+            38
+          ]
+        },
+        "AT+QHTTPGETEX": {
+          "sections": [
+            20
+          ],
+          "pages": [
+            6,
+            10,
+            20,
+            21,
+            38
+          ]
+        },
+        "AT+QHTTPPOSFILE": {
+          "sections": [],
+          "pages": [
+            23
+          ]
+        },
+        "AT+QHTTPPOST": {
+          "sections": [
+            21
+          ],
+          "pages": [
+            6,
+            10,
+            12,
+            21,
+            22,
+            30,
+            34,
+            37,
+            38
+          ]
+        },
+        "AT+QHTTPPOSTFILE": {
+          "sections": [
+            23
+          ],
+          "pages": [
+            6,
+            10,
+            23,
+            31,
+            36,
+            37,
+            38
+          ]
+        },
+        "AT+QHTTPREAD": {
+          "sections": [
+            24
+          ],
+          "pages": [
+            5,
+            6,
+            10,
+            11,
+            12,
+            17,
+            24,
+            25,
+            29,
+            30,
+            32,
+            34,
+            38
+          ]
+        },
+        "AT+QHTTPREADFILE": {
+          "sections": [
+            26
+          ],
+          "pages": [
+            6,
+            10,
+            11,
+            17,
+            26,
+            29,
+            31,
+            32,
+            36,
+            38
+          ]
+        },
+        "AT+QHTTPSTOP": {
+          "sections": [
+            26
+          ],
+          "pages": [
+            6,
+            26,
+            27
+          ]
+        },
+        "AT+QHTTPURL": {
+          "sections": [
+            18
+          ],
+          "pages": [
+            5,
+            6,
+            10,
+            11,
+            12,
+            18,
+            28,
+            30,
+            31,
+            32,
+            34,
+            36,
+            38
+          ]
+        },
+        "AT+QHTTTPREAD": {
+          "sections": [],
+          "pages": [
+            38
+          ]
+        },
+        "AT+QIACT": {
+          "sections": [],
+          "pages": [
+            10,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            35,
+            37,
+            38
+          ]
+        },
+        "AT+QICSGP": {
+          "sections": [],
+          "pages": [
+            10,
+            28,
+            29,
+            30,
+            31,
+            33,
+            35,
+            37
+          ]
+        },
+        "AT+QIDEACT": {
+          "sections": [],
+          "pages": [
+            11,
+            38
+          ]
+        },
+        "AT+QIDNSCFG": {
+          "sections": [],
+          "pages": [
+            37,
+            38
+          ]
+        },
+        "AT+QSSLCFG": {
+          "sections": [],
+          "pages": [
+            10,
+            17,
+            32,
+            33,
+            34,
+            35,
+            36
+          ]
+        },
+        "AT+QSSLCFG=\"cacert\"": {
+          "sections": [],
+          "pages": [
+            34,
+            36
+          ]
+        },
+        "AT+QSSLCFG=\"ciphersuite\"": {
+          "sections": [],
+          "pages": [
+            32,
+            33,
+            35
+          ]
+        },
+        "AT+QSSLCFG=\"clientcert\"": {
+          "sections": [],
+          "pages": [
+            34,
+            36
+          ]
+        },
+        "AT+QSSLCFG=\"clientkey\"": {
+          "sections": [],
+          "pages": [
+            34,
+            36
+          ]
+        },
+        "AT+QSSLCFG=\"seclevel\"": {
+          "sections": [],
+          "pages": [
+            32,
+            33,
+            35
+          ]
+        },
+        "AT+QSSLCFG=\"sslversion\"": {
+          "sections": [],
+          "pages": [
+            32,
+            33,
+            35
+          ]
+        },
+        "ATO": {
+          "sections": [],
+          "pages": [
+            12
+          ]
+        }
+      }
+    },
+    "quectel-lte-standard-a-ims-xml@1.1": {
+      "sha256": "03357cada7201694a7d285df837728042cf78749e16aadba5a6a0b3391273840",
+      "commands": {
+        "AT+CFUN": {
+          "sections": [],
+          "pages": [
+            11,
+            12
+          ]
+        },
+        "AT+QFDEL": {
+          "sections": [],
+          "pages": [
+            11,
+            12,
+            18,
+            19,
+            20
+          ]
+        },
+        "AT+QFLST": {
+          "sections": [],
+          "pages": [
+            11,
+            12,
+            18,
+            19,
+            20
+          ]
+        },
+        "AT+QFTPCFG": {
+          "sections": [],
+          "pages": [
+            19
+          ]
+        },
+        "AT+QFTPGET": {
+          "sections": [],
+          "pages": [
+            12,
+            19
+          ]
+        },
+        "AT+QFTPOPEN": {
+          "sections": [],
+          "pages": [
+            19
+          ]
+        },
+        "AT+QFUPL": {
+          "sections": [],
+          "pages": [
+            12,
+            18
+          ]
+        },
+        "AT+QHTTPGET": {
+          "sections": [],
+          "pages": [
+            20
+          ]
+        },
+        "AT+QHTTPREADFILE": {
+          "sections": [],
+          "pages": [
+            12,
+            20
+          ]
+        },
+        "AT+QHTTPURL": {
+          "sections": [],
+          "pages": [
+            20
+          ]
+        },
+        "AT+QIACT": {
+          "sections": [],
+          "pages": [
+            19,
+            20,
+            21
+          ]
+        },
+        "AT+QICSGP": {
+          "sections": [],
+          "pages": [
+            19,
+            20,
+            21
+          ]
+        },
+        "AT+QIMSXML": {
+          "sections": [
+            15,
+            16
+          ],
+          "pages": [
+            5,
+            11,
+            12,
+            13,
+            15,
+            16,
+            18,
+            19,
+            20,
+            21
+          ]
+        },
+        "AT+QIMSXML=\"default\"": {
+          "sections": [
+            16
+          ],
+          "pages": [
+            5,
+            16
+          ]
+        },
+        "AT+QIMSXML=\"forceupdate\"": {
+          "sections": [
+            15
+          ],
+          "pages": [
+            5,
+            11,
+            13,
+            15,
+            18,
+            19,
+            21
+          ]
+        },
+        "AT+QIMSXML=\"version\"": {
+          "sections": [
+            16
+          ],
+          "pages": [
+            5,
+            16,
+            18,
+            19,
+            20,
+            21
+          ]
+        }
+      }
+    },
+    "quectel-lte-standard-a-low-power@1.2": {
+      "sha256": "feaf85915454379a680c3b62f30a46237d2113cad20ee46823966c81ca1453b4",
+      "commands": {
+        "AT+QINDCFG": {
+          "sections": [],
+          "pages": [
+            11
+          ]
+        },
+        "AT+QSCLK": {
+          "sections": [],
+          "pages": [
+            13,
+            14,
+            15
+          ]
+        },
+        "AT+QURCCFG": {
+          "sections": [],
+          "pages": [
+            11,
+            13,
+            16
+          ]
+        }
+      }
+    },
+    "quectel-lte-standard-a-mqtt@1.6": {
+      "sha256": "0638a7e631c04fd9aa53733324eb02bf94c690d0666a897180d63c68909bcb18",
+      "commands": {
+        "AT+QFUPL": {
+          "sections": [],
+          "pages": [
+            34
+          ]
+        },
+        "AT+QMTC": {
+          "sections": [],
+          "pages": [
+            25
+          ]
+        },
+        "AT+QMTCFG": {
+          "sections": [
+            12,
+            20
+          ],
+          "pages": [
+            4,
+            5,
+            6,
+            10,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            20,
+            23,
+            26,
+            27,
+            32,
+            34
+          ]
+        },
+        "AT+QMTCFG=\"aliauth\"": {
+          "sections": [],
+          "pages": [
+            15,
+            32
+          ]
+        },
+        "AT+QMTCFG=\"close/time\"": {
+          "sections": [],
+          "pages": [
+            16
+          ]
+        },
+        "AT+QMTCFG=\"dataformat\"": {
+          "sections": [],
+          "pages": [
+            16
+          ]
+        },
+        "AT+QMTCFG=\"edit/timeout\"": {
+          "sections": [],
+          "pages": [
+            4,
+            17
+          ]
+        },
+        "AT+QMTCFG=\"hwprodid\"": {
+          "sections": [],
+          "pages": [
+            5
+          ]
+        },
+        "AT+QMTCFG=\"keepalive\"": {
+          "sections": [],
+          "pages": [
+            14
+          ]
+        },
+        "AT+QMTCFG=\"onenet\"": {
+          "sections": [],
+          "pages": [
+            16
+          ]
+        },
+        "AT+QMTCFG=\"pdpcid\"": {
+          "sections": [],
+          "pages": [
+            13
+          ]
+        },
+        "AT+QMTCFG=\"protocol/check\"": {
+          "sections": [],
+          "pages": [
+            17
+          ]
+        },
+        "AT+QMTCFG=\"recv/mode\"": {
+          "sections": [],
+          "pages": [
+            15,
+            32,
+            34
+          ]
+        },
+        "AT+QMTCFG=\"send/mode\"": {
+          "sections": [],
+          "pages": [
+            16
+          ]
+        },
+        "AT+QMTCFG=\"session\"": {
+          "sections": [],
+          "pages": [
+            14
+          ]
+        },
+        "AT+QMTCFG=\"ssl\"": {
+          "sections": [],
+          "pages": [
+            13,
+            34
+          ]
+        },
+        "AT+QMTCFG=\"timeout\"": {
+          "sections": [],
+          "pages": [
+            14,
+            23,
+            27
+          ]
+        },
+        "AT+QMTCFG=\"version\"": {
+          "sections": [],
+          "pages": [
+            13
+          ]
+        },
+        "AT+QMTCFG=\"view/mode\"": {
+          "sections": [],
+          "pages": [
+            17
+          ]
+        },
+        "AT+QMTCFG=\"wakeup/topic\"": {
+          "sections": [],
+          "pages": [
+            5,
+            18
+          ]
+        },
+        "AT+QMTCFG=\"will\"": {
+          "sections": [],
+          "pages": [
+            14
+          ]
+        },
+        "AT+QMTCFG=\"willex\"": {
+          "sections": [],
+          "pages": [
+            15
+          ]
+        },
+        "AT+QMTCLOSE": {
+          "sections": [
+            21
+          ],
+          "pages": [
+            6,
+            10,
+            21
+          ]
+        },
+        "AT+QMTCONN": {
+          "sections": [
+            22
+          ],
+          "pages": [
+            6,
+            10,
+            20,
+            22,
+            32,
+            35
+          ]
+        },
+        "AT+QMTDISC": {
+          "sections": [
+            23
+          ],
+          "pages": [
+            6,
+            10,
+            23,
+            33,
+            36
+          ]
+        },
+        "AT+QMTOPEN": {
+          "sections": [
+            20
+          ],
+          "pages": [
+            6,
+            10,
+            20,
+            30,
+            32,
+            35
+          ]
+        },
+        "AT+QMTPUBEX": {
+          "sections": [
+            26
+          ],
+          "pages": [
+            6,
+            10,
+            26,
+            33,
+            35
+          ]
+        },
+        "AT+QMTRECV": {
+          "sections": [
+            27
+          ],
+          "pages": [
+            6,
+            27,
+            28
+          ]
+        },
+        "AT+QMTSUB": {
+          "sections": [
+            24
+          ],
+          "pages": [
+            6,
+            10,
+            24,
+            33,
+            35
+          ]
+        },
+        "AT+QMTUNS": {
+          "sections": [
+            25
+          ],
+          "pages": [
+            6,
+            10,
+            25,
+            33
+          ]
+        },
+        "AT+QSSLCFG": {
+          "sections": [],
+          "pages": [
+            20,
+            34,
+            35
+          ]
+        },
+        "AT+QSSLCFG=\"cacert\"": {
+          "sections": [],
+          "pages": [
+            34
+          ]
+        },
+        "AT+QSSLCFG=\"ciphersuite\"": {
+          "sections": [],
+          "pages": [
+            35
+          ]
+        },
+        "AT+QSSLCFG=\"clientcert\"": {
+          "sections": [],
+          "pages": [
+            34
+          ]
+        },
+        "AT+QSSLCFG=\"clientkey\"": {
+          "sections": [],
+          "pages": [
+            35
+          ]
+        },
+        "AT+QSSLCFG=\"ignorelocaltime\"": {
+          "sections": [],
+          "pages": [
+            35
+          ]
+        },
+        "AT+QSSLCFG=\"seclevel\"": {
+          "sections": [],
+          "pages": [
+            35
+          ]
+        },
+        "AT+QSSLCFG=\"sslversion\"": {
+          "sections": [],
+          "pages": [
+            35
+          ]
+        }
+      }
+    },
+    "quectel-lte-standard-a-mux@1.3": {
+      "sha256": "92e3b43b2d9251d91b9a508abc65d0b6cc09b616e375338ebfdc54df392eafe1",
+      "commands": {
+        "AT+CMUX": {
+          "sections": [
+            13
+          ],
+          "pages": [
+            4,
+            5,
+            13,
+            14,
+            25,
+            27
+          ]
+        },
+        "ATI": {
+          "sections": [],
+          "pages": [
+            26,
+            28
+          ]
+        }
+      }
+    },
+    "quectel-lte-standard-a-ppp@1.7": {
+      "sha256": "481ba1d777a78f440d8a2d9c46dd3b81b68e621917896e311c4558c43c466339",
+      "commands": {
+        "AT&C": {
+          "sections": [],
+          "pages": [
+            16
+          ]
+        },
+        "AT&D": {
+          "sections": [],
+          "pages": [
+            15,
+            17
+          ]
+        },
+        "AT+CGACT": {
+          "sections": [],
+          "pages": [
+            12,
+            13
+          ]
+        },
+        "AT+CGDCONT": {
+          "sections": [],
+          "pages": [
+            12,
+            13,
+            22,
+            23
+          ]
+        },
+        "AT+CGREG": {
+          "sections": [],
+          "pages": [
+            12,
+            13,
+            14
+          ]
+        },
+        "AT+CPIN": {
+          "sections": [],
+          "pages": [
+            12,
+            13,
+            14
+          ]
+        },
+        "AT+CREG": {
+          "sections": [],
+          "pages": [
+            12,
+            13,
+            14
+          ]
+        },
+        "AT+IPR": {
+          "sections": [],
+          "pages": [
+            12,
+            13,
+            14
+          ]
+        },
+        "ATD": {
+          "sections": [],
+          "pages": [
+            12,
+            13,
+            14
+          ]
+        },
+        "ATO": {
+          "sections": [],
+          "pages": [
+            4,
+            6,
+            16
+          ]
+        }
+      }
+    },
+    "quectel-lte-standard-a-quecell@1.6": {
+      "sha256": "cca8493f3f4915bd4631e19c97722919946bd783d091db4a2ea596272aeec447",
+      "commands": {
+        "AT+QCELL": {
+          "sections": [
+            17
+          ],
+          "pages": [
+            4,
+            6,
+            17,
+            19
+          ]
+        },
+        "AT+QCELLINFO": {
+          "sections": [
+            19
+          ],
+          "pages": [
+            5,
+            6,
+            19,
+            20,
+            21,
+            22
+          ]
+        },
+        "AT+QCFG": {
+          "sections": [
+            21
+          ],
+          "pages": [
+            21,
+            22
+          ]
+        },
+        "AT+QCFG=\"qcellinfo/fmt\"": {
+          "sections": [
+            21
+          ],
+          "pages": [
+            21,
+            22
+          ]
+        },
+        "AT+QENG": {
+          "sections": [
+            11
+          ],
+          "pages": [
+            4,
+            5,
+            6,
+            11,
+            13,
+            15,
+            16,
+            17
+          ]
+        }
+      }
+    },
+    "quectel-lte-standard-a-rf-ftm@1.3": {
+      "sha256": "6170d75823119a83240b8093f784e95c80fe5f2f91ac183912941cd22fc90333",
+      "commands": {
+        "AT+QRFTEST": {
+          "sections": [
+            13
+          ],
+          "pages": [
+            4,
+            5,
+            13,
+            14,
+            17
+          ]
+        },
+        "AT+QRFTESTMODE": {
+          "sections": [
+            10
+          ],
+          "pages": [
+            5,
+            10,
+            16,
+            17
+          ]
+        },
+        "AT+QRXFTM": {
+          "sections": [
+            11
+          ],
+          "pages": [
+            5,
+            11,
+            16
+          ]
+        }
+      }
+    },
+    "quectel-lte-standard-a-ssl@1.4": {
+      "sha256": "bb1a1af266bbd17cc38c832ba8468c51c2cd3c0d62bbe84d71d5cffa744c7573",
+      "commands": {
+        "AT&D": {
+          "sections": [],
+          "pages": [
+            13,
+            34
+          ]
+        },
+        "AT+CCLK": {
+          "sections": [],
+          "pages": [
+            13
+          ]
+        },
+        "AT+QFUPL": {
+          "sections": [],
+          "pages": [
+            35
+          ]
+        },
+        "AT+QIACT": {
+          "sections": [],
+          "pages": [
+            12,
+            25,
+            31,
+            35
+          ]
+        },
+        "AT+QICSGP": {
+          "sections": [],
+          "pages": [
+            12,
+            31
+          ]
+        },
+        "AT+QIDEACT": {
+          "sections": [],
+          "pages": [
+            12,
+            31
+          ]
+        },
+        "AT+QIDNSCFG": {
+          "sections": [],
+          "pages": [
+            35
+          ]
+        },
+        "AT+QIGETERROR": {
+          "sections": [],
+          "pages": [
+            36
+          ]
+        },
+        "AT+QISWTMD": {
+          "sections": [],
+          "pages": [
+            12,
+            13
+          ]
+        },
+        "AT+QSSLCFG": {
+          "sections": [
+            16
+          ],
+          "pages": [
+            4,
+            5,
+            6,
+            12,
+            13,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            25,
+            28,
+            31,
+            32,
+            35
+          ]
+        },
+        "AT+QSSLCFG=\"alpn\"": {
+          "sections": [],
+          "pages": [
+            4,
+            21
+          ]
+        },
+        "AT+QSSLCFG=\"cacert\"": {
+          "sections": [],
+          "pages": [
+            17,
+            32
+          ]
+        },
+        "AT+QSSLCFG=\"cacertex\"": {
+          "sections": [],
+          "pages": [
+            18
+          ]
+        },
+        "AT+QSSLCFG=\"ciphersuite\"": {
+          "sections": [],
+          "pages": [
+            17,
+            31
+          ]
+        },
+        "AT+QSSLCFG=\"clientcert\"": {
+          "sections": [],
+          "pages": [
+            18
+          ]
+        },
+        "AT+QSSLCFG=\"clientkey\"": {
+          "sections": [],
+          "pages": [
+            18
+          ]
+        },
+        "AT+QSSLCFG=\"closetimemode\"": {
+          "sections": [],
+          "pages": [
+            20,
+            28
+          ]
+        },
+        "AT+QSSLCFG=\"dtls\"": {
+          "sections": [],
+          "pages": [
+            4,
+            22
+          ]
+        },
+        "AT+QSSLCFG=\"dtlsversion\"": {
+          "sections": [],
+          "pages": [
+            4,
+            22
+          ]
+        },
+        "AT+QSSLCFG=\"ignorelocaltime\"": {
+          "sections": [],
+          "pages": [
+            19
+          ]
+        },
+        "AT+QSSLCFG=\"negotiatetime\"": {
+          "sections": [],
+          "pages": [
+            19
+          ]
+        },
+        "AT+QSSLCFG=\"psk\"": {
+          "sections": [],
+          "pages": [
+            4,
+            21
+          ]
+        },
+        "AT+QSSLCFG=\"renegotiation\"": {
+          "sections": [],
+          "pages": [
+            4,
+            22
+          ]
+        },
+        "AT+QSSLCFG=\"seclevel\"": {
+          "sections": [],
+          "pages": [
+            19,
+            31
+          ]
+        },
+        "AT+QSSLCFG=\"session_cache\"": {
+          "sections": [],
+          "pages": [
+            21
+          ]
+        },
+        "AT+QSSLCFG=\"sni\"": {
+          "sections": [],
+          "pages": [
+            20
+          ]
+        },
+        "AT+QSSLCFG=\"sslversion\"": {
+          "sections": [],
+          "pages": [
+            17,
+            31
+          ]
+        },
+        "AT+QSSLCLOSE": {
+          "sections": [
+            28
+          ],
+          "pages": [
+            6,
+            12,
+            25,
+            28,
+            30,
+            33,
+            34
+          ]
+        },
+        "AT+QSSLOPEN": {
+          "sections": [
+            25
+          ],
+          "pages": [
+            5,
+            6,
+            12,
+            25,
+            32,
+            33,
+            34
+          ]
+        },
+        "AT+QSSLRECV": {
+          "sections": [
+            27
+          ],
+          "pages": [
+            6,
+            13,
+            27,
+            28,
+            30,
+            32,
+            33
+          ]
+        },
+        "AT+QSSLSEND": {
+          "sections": [
+            26
+          ],
+          "pages": [
+            6,
+            13,
+            26,
+            32,
+            33
+          ]
+        },
+        "AT+QSSLSTATE": {
+          "sections": [
+            29
+          ],
+          "pages": [
+            6,
+            29,
+            32,
+            33
+          ]
+        },
+        "ATO": {
+          "sections": [],
+          "pages": [
+            13
+          ]
+        }
+      }
+    },
+    "quectel-lte-standard-a-tcpip@1.7": {
+      "sha256": "cd1e7321fe35e016b3af2d5db590ce6c3cd798ecb9454a9c93c0b7fb61fd3b80",
+      "commands": {
+        "AT&D": {
+          "sections": [],
+          "pages": [
+            13
+          ]
+        },
+        "AT+CCLK": {
+          "sections": [],
+          "pages": [
+            55
+          ]
+        },
+        "AT+CEREG": {
+          "sections": [],
+          "pages": [
+            12
+          ]
+        },
+        "AT+CFUN": {
+          "sections": [],
+          "pages": [
+            12,
+            13
+          ]
+        },
+        "AT+CGEQMIN": {
+          "sections": [],
+          "pages": [
+            12,
+            26
+          ]
+        },
+        "AT+CGEQREQ": {
+          "sections": [],
+          "pages": [
+            12,
+            26
+          ]
+        },
+        "AT+CGQMIN": {
+          "sections": [],
+          "pages": [
+            12,
+            26
+          ]
+        },
+        "AT+CGQREQ": {
+          "sections": [],
+          "pages": [
+            12,
+            26
+          ]
+        },
+        "AT+CGREG": {
+          "sections": [],
+          "pages": [
+            12
+          ]
+        },
+        "AT+CPIN": {
+          "sections": [],
+          "pages": [
+            12
+          ]
+        },
+        "AT+CREG": {
+          "sections": [],
+          "pages": [
+            5
+          ]
+        },
+        "AT+QIACT": {
+          "sections": [
+            27
+          ],
+          "pages": [
+            7,
+            12,
+            27,
+            28,
+            40,
+            41,
+            42,
+            43,
+            48,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55
+          ]
+        },
+        "AT+QICFG": {
+          "sections": [
+            16,
+            26
+          ],
+          "pages": [
+            4,
+            5,
+            7,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            26,
+            55,
+            56
+          ]
+        },
+        "AT+QICFG=\"close/mode\"": {
+          "sections": [],
+          "pages": [
+            4,
+            21
+          ]
+        },
+        "AT+QICFG=\"dataformat\"": {
+          "sections": [],
+          "pages": [
+            17
+          ]
+        },
+        "AT+QICFG=\"dns/cache\"": {
+          "sections": [],
+          "pages": [
+            5,
+            23
+          ]
+        },
+        "AT+QICFG=\"formatcfg\"": {
+          "sections": [],
+          "pages": [
+            4,
+            20
+          ]
+        },
+        "AT+QICFG=\"passiveclosed\"": {
+          "sections": [],
+          "pages": [
+            4,
+            18
+          ]
+        },
+        "AT+QICFG=\"pdp/retry\"": {
+          "sections": [],
+          "pages": [
+            5,
+            22
+          ]
+        },
+        "AT+QICFG=\"qisend/timeout\"": {
+          "sections": [],
+          "pages": [
+            4,
+            21
+          ]
+        },
+        "AT+QICFG=\"recv/buffersize\"": {
+          "sections": [],
+          "pages": [
+            5,
+            23
+          ]
+        },
+        "AT+QICFG=\"recv/ignore\"": {
+          "sections": [],
+          "pages": [
+            4,
+            20,
+            56
+          ]
+        },
+        "AT+QICFG=\"recvind\"": {
+          "sections": [],
+          "pages": [
+            4,
+            19
+          ]
+        },
+        "AT+QICFG=\"send/auto\"": {
+          "sections": [],
+          "pages": [
+            4,
+            20,
+            56
+          ]
+        },
+        "AT+QICFG=\"send/buffersize\"": {
+          "sections": [],
+          "pages": [
+            4,
+            20
+          ]
+        },
+        "AT+QICFG=\"sendinfo\"": {
+          "sections": [],
+          "pages": [
+            5,
+            21
+          ]
+        },
+        "AT+QICFG=\"tcp/accept\"": {
+          "sections": [],
+          "pages": [
+            19
+          ]
+        },
+        "AT+QICFG=\"tcp/accetp\"": {
+          "sections": [],
+          "pages": [
+            4
+          ]
+        },
+        "AT+QICFG=\"tcp/keepalive\"": {
+          "sections": [],
+          "pages": [
+            19
+          ]
+        },
+        "AT+QICFG=\"tcp/rawdata/crc\"": {
+          "sections": [],
+          "pages": [
+            5,
+            22
+          ]
+        },
+        "AT+QICFG=\"tcp/retranscfg\"": {
+          "sections": [],
+          "pages": [
+            4,
+            19
+          ]
+        },
+        "AT+QICFG=\"tcp/sendmode\"": {
+          "sections": [],
+          "pages": [
+            4,
+            21
+          ]
+        },
+        "AT+QICFG=\"transpktsize\"": {
+          "sections": [],
+          "pages": [
+            17
+          ]
+        },
+        "AT+QICFG=\"transwaittm\"": {
+          "sections": [],
+          "pages": [
+            17
+          ]
+        },
+        "AT+QICFG=\"udp/readmode\"": {
+          "sections": [],
+          "pages": [
+            18
+          ]
+        },
+        "AT+QICFG=\"udp/sendmode\"": {
+          "sections": [],
+          "pages": [
+            18
+          ]
+        },
+        "AT+QICFG=\"viewmode\"": {
+          "sections": [],
+          "pages": [
+            4,
+            18
+          ]
+        },
+        "AT+QICFG=\"wakeup/data\"": {
+          "sections": [],
+          "pages": [
+            22,
+            55,
+            56
+          ]
+        },
+        "AT+QICFG=\"window/scale\"": {
+          "sections": [],
+          "pages": [
+            5,
+            23
+          ]
+        },
+        "AT+QICLOSE": {
+          "sections": [
+            31
+          ],
+          "pages": [
+            7,
+            12,
+            14,
+            29,
+            31,
+            45,
+            49,
+            50,
+            51,
+            53,
+            54
+          ]
+        },
+        "AT+QICSGP": {
+          "sections": [
+            26
+          ],
+          "pages": [
+            5,
+            7,
+            12,
+            13,
+            26,
+            27,
+            48
+          ]
+        },
+        "AT+QIDE": {
+          "sections": [],
+          "pages": [
+            12
+          ]
+        },
+        "AT+QIDEACT": {
+          "sections": [
+            28
+          ],
+          "pages": [
+            7,
+            12,
+            28,
+            46,
+            48
+          ]
+        },
+        "AT+QIDNSCFG": {
+          "sections": [
+            42
+          ],
+          "pages": [
+            7,
+            42
+          ]
+        },
+        "AT+QIDNSGIP": {
+          "sections": [
+            43
+          ],
+          "pages": [
+            7,
+            43
+          ]
+        },
+        "AT+QIGETERROR": {
+          "sections": [
+            44
+          ],
+          "pages": [
+            7,
+            30,
+            44,
+            55,
+            57
+          ]
+        },
+        "AT+QIOPEN": {
+          "sections": [
+            29
+          ],
+          "pages": [
+            5,
+            7,
+            12,
+            13,
+            29,
+            39,
+            48,
+            50,
+            51,
+            52,
+            53,
+            55
+          ]
+        },
+        "AT+QIRD": {
+          "sections": [
+            36
+          ],
+          "pages": [
+            7,
+            13,
+            14,
+            29,
+            36,
+            37,
+            45,
+            49,
+            52,
+            54
+          ]
+        },
+        "AT+QISDE": {
+          "sections": [
+            43
+          ],
+          "pages": [
+            7,
+            43,
+            44
+          ]
+        },
+        "AT+QISEND": {
+          "sections": [
+            33
+          ],
+          "pages": [
+            5,
+            7,
+            12,
+            13,
+            20,
+            21,
+            25,
+            29,
+            33,
+            34,
+            35,
+            38,
+            43,
+            44,
+            49,
+            51,
+            53,
+            54
+          ]
+        },
+        "AT+QISENDEX": {
+          "sections": [
+            37
+          ],
+          "pages": [
+            6,
+            7,
+            21,
+            25,
+            35,
+            37,
+            38,
+            49
+          ]
+        },
+        "AT+QISENDHEX": {
+          "sections": [],
+          "pages": [
+            35,
+            38
+          ]
+        },
+        "AT+QISTATE": {
+          "sections": [
+            31
+          ],
+          "pages": [
+            7,
+            31,
+            32,
+            49,
+            51,
+            52,
+            53
+          ]
+        },
+        "AT+QISWTMD": {
+          "sections": [
+            39
+          ],
+          "pages": [
+            7,
+            13,
+            39
+          ]
+        },
+        "AT+QNTP": {
+          "sections": [
+            41
+          ],
+          "pages": [
+            7,
+            41,
+            55
+          ]
+        },
+        "AT+QPING": {
+          "sections": [
+            40
+          ],
+          "pages": [
+            7,
+            40,
+            54
+          ]
+        },
+        "AT+QPOWD": {
+          "sections": [],
+          "pages": [
+            12
+          ]
+        },
+        "ATO": {
+          "sections": [],
+          "pages": [
+            14
+          ]
+        }
+      }
+    },
+    "quectel-lte-standard-a-usb@1.4": {
+      "sha256": "1945d4d1a97f2c591c71a5482b6509ac7512fbb2587959e82d8248051ef189e7",
+      "commands": {
+        "AT+QGPSCFG": {
+          "sections": [],
+          "pages": [
+            24
+          ]
+        },
+        "AT+QGPSCFG=\"outport\"": {
+          "sections": [],
+          "pages": [
+            24
+          ]
+        }
+      }
+    },
+    "quectel-lte-standard-a-wifi-scan@1.2": {
+      "sha256": "5efebc1f9f7193c65a910849382f2a28e0ab31d46c3275707f81b7dc3787be4f",
+      "commands": {
+        "AT+QWIFISCAN": {
+          "sections": [
+            10
+          ],
+          "pages": [
+            4,
+            5,
+            10,
+            11,
+            12
+          ]
+        }
+      }
+    },
+    "quectel-multi-series-gnss@1.1": {
+      "sha256": "50bf192ae0b22e4ff80ab59730256e217c8a9e0cc5a70b03cbd4a9c989d36c92",
+      "commands": {
+        "AT+QAGPS": {
+          "sections": [
+            25
+          ],
+          "pages": [
+            5,
+            25,
+            41,
+            42
+          ]
+        },
+        "AT+QAGPSCFG": {
+          "sections": [
+            26
+          ],
+          "pages": [
+            4,
+            5,
+            26
+          ]
+        },
+        "AT+QGPS": {
+          "sections": [
+            19
+          ],
+          "pages": [
+            5,
+            9,
+            19,
+            20,
+            21,
+            23,
+            40,
+            41,
+            42
+          ]
+        },
+        "AT+QGPSCFG": {
+          "sections": [
+            5,
+            11,
+            12,
+            13,
+            14,
+            16,
+            17,
+            18
+          ],
+          "pages": [
+            4,
+            5,
+            9,
+            11,
+            12,
+            13,
+            14,
+            16,
+            17,
+            18,
+            19,
+            23,
+            40,
+            41,
+            42
+          ]
+        },
+        "AT+QGPSCFG=\"apflash\"": {
+          "sections": [
+            17
+          ],
+          "pages": [
+            5,
+            17
+          ]
+        },
+        "AT+QGPSCFG=\"autogps\"": {
+          "sections": [
+            16
+          ],
+          "pages": [
+            5,
+            16
+          ]
+        },
+        "AT+QGPSCFG=\"gnssconfig\"": {
+          "sections": [
+            14
+          ],
+          "pages": [
+            5,
+            14
+          ]
+        },
+        "AT+QGPSCFG=\"gpsnmeatype\"": {
+          "sections": [
+            13
+          ],
+          "pages": [
+            5,
+            13,
+            23
+          ]
+        },
+        "AT+QGPSCFG=\"nmeasrc\"": {
+          "sections": [
+            5,
+            12
+          ],
+          "pages": [
+            5,
+            9,
+            12,
+            40,
+            41
+          ]
+        },
+        "AT+QGPSCFG=\"ntp\"": {
+          "sections": [
+            18
+          ],
+          "pages": [
+            5,
+            18
+          ]
+        },
+        "AT+QGPSCFG=\"outport\"": {
+          "sections": [
+            11
+          ],
+          "pages": [
+            5,
+            11,
+            12,
+            40
+          ]
+        },
+        "AT+QGPSCFG=\"urc\"": {
+          "sections": [
+            17
+          ],
+          "pages": [
+            5,
+            17,
+            41,
+            42
+          ]
+        },
+        "AT+QGPSEND": {
+          "sections": [
+            20
+          ],
+          "pages": [
+            5,
+            9,
+            20,
+            40,
+            42
+          ]
+        },
+        "AT+QGPSGNMEA": {
+          "sections": [
+            23
+          ],
+          "pages": [
+            5,
+            9,
+            12,
+            13,
+            23,
+            24,
+            40,
+            41
+          ]
+        },
+        "AT+QGPSLOC": {
+          "sections": [
+            21
+          ],
+          "pages": [
+            5,
+            9,
+            21,
+            40
+          ]
+        },
+        "AT+QGPSVBCKP": {
+          "sections": [
+            27
+          ],
+          "pages": [
+            5,
+            27,
+            39
+          ]
+        },
+        "AT+QIACT": {
+          "sections": [],
+          "pages": [
+            41
+          ]
+        }
+      }
+    }
+  }
+}
