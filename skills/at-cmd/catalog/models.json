@@ -4,25 +4,56 @@
     {
       "manufacturer": "Quectel",
       "model_family": "EC600M 系列",
-      "reported_aliases": ["EC600MCN_LE"],
+      "reported_aliases": [
+        "EC600MCN_LE"
+      ],
       "platform_hint": "ASR1606 系列，候选资料线索",
-      "observed_firmware": ["LTE01R06A19_C_SDK_A"],
-      "verified_functions": ["AT 识别", "SIM 查询", "LTE 注册查询", "分组域附着查询"],
       "sources": [
-        {"document_id": "quectel-lte-standard-a-at", "version": "1.4", "pdf_pages": [13, 21, 73, 147, 172, 173]},
-        {"document_id": "quectel-lte-standard-a-tcpip", "version": "1.7", "pdf_pages": [10, 11]}
+        {
+          "document_id": "quectel-lte-standard-a-at",
+          "version": "1.4",
+          "pdf_pages": [
+            13,
+            21,
+            73,
+            147,
+            172,
+            173
+          ]
+        },
+        {
+          "document_id": "quectel-lte-standard-a-tcpip",
+          "version": "1.7",
+          "pdf_pages": [
+            10,
+            11
+          ]
+        }
       ]
     },
     {
       "manufacturer": "Quectel",
       "model_family": "EC800M-CN",
-      "reported_aliases": ["EC800M-CN"],
+      "reported_aliases": [
+        "EC800M-CN"
+      ],
       "platform_hint": "ASR1606 系列，候选资料线索",
-      "observed_firmware": [],
-      "verified_functions": [],
       "sources": [
-        {"document_id": "quectel-lte-standard-a-at", "version": "1.4", "pdf_pages": [13]},
-        {"document_id": "quectel-lte-standard-a-tcpip", "version": "1.7", "pdf_pages": [10, 11]}
+        {
+          "document_id": "quectel-lte-standard-a-at",
+          "version": "1.4",
+          "pdf_pages": [
+            13
+          ]
+        },
+        {
+          "document_id": "quectel-lte-standard-a-tcpip",
+          "version": "1.7",
+          "pdf_pages": [
+            10,
+            11
+          ]
+        }
       ]
     }
   ]

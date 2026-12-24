@@ -2,7 +2,7 @@
 
 ## 适用范围和资料
 
-使用 TCP/IP 指导 V1.7 适用表内的模组，采用内置 TCP/IP 栈、IPv4、TCP 客户端缓存模式。按完整型号和当前固件确认具体命令。历史 COM6（Quectel USB AT Port，115200 / 8N1）报告 `EC600MCN_LE`、`LTE01R06A19_C_SDK_A`。实测分别出现过未注册未附着（`+CEREG: 0,0`、`+CGATT: 0`）和已注册已附着（`+CEREG: 0,1`、`+CGATT: 1`）。TCP 收发是手册预期，需在当前固件和测试服务器上验证。
+适用于 TCP/IP 指导 V1.7 所列型号的内置 TCP/IP 栈、IPv4 和 TCP 客户端缓存模式。按完整型号和当前固件确认命令。串口、波特率和测试服务器由本次任务提供。执行时以本次串口回包及服务器回显作为判断依据。
 
 - **AT V1.4**：`Quectel_LTE_Standard(A)系列_AT命令手册_V1.4.pdf`。适用型号见 PDF 13 页。
 - **TCP V1.7**：`Quectel_LTE_Standard(A)系列_TCP(IP)_应用指导_V1.7.pdf`。适用型号见 PDF 10 页，缓存模式示例见 PDF 48–50 页。

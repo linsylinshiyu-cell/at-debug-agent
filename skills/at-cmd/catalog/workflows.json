@@ -15,8 +15,7 @@
         "在当前固件核对所需私有命令的可用性"
       ],
       "status": "documented",
-      "hardware_verification": "EC600MCN_LE 已验证串口、SIM、注册和附着。TCP 建连与收发待实测。",
-      "reference": "references/ec600m-tcp-client.md",
+      "reference": "references/quectel-lte-a-tcp-client.md",
       "sources": [
         {
           "document_id": "quectel-lte-standard-a-at",
@@ -85,7 +84,6 @@
         "确认该命令和参数的固件限制"
       ],
       "status": "documented",
-      "hardware_verification": "部分基础查询在 EC600MCN_LE 实测，单条命令见型号目录。",
       "reference": "references/operation-guides.md",
       "section": "基础查询（LTE Standard(A)）",
       "sources": [
@@ -126,7 +124,6 @@
         "确认该命令和参数的固件限制"
       ],
       "status": "documented",
-      "hardware_verification": "手册指导，未实测。",
       "reference": "references/operation-guides.md",
       "section": "HTTP(S) GET",
       "sources": [
@@ -169,7 +166,6 @@
         "确认该命令和参数的固件限制"
       ],
       "status": "documented",
-      "hardware_verification": "手册指导，未实测。",
       "reference": "references/operation-guides.md",
       "section": "MQTT 连接和收发",
       "sources": [
@@ -206,7 +202,6 @@
         "确认该命令和参数的固件限制"
       ],
       "status": "documented",
-      "hardware_verification": "手册指导，未实测。",
       "reference": "references/operation-guides.md",
       "section": "文件查询和读取",
       "sources": [
@@ -242,7 +237,6 @@
         "确认该命令和参数的固件限制"
       ],
       "status": "documented",
-      "hardware_verification": "手册指导，未实测。",
       "reference": "references/operation-guides.md",
       "section": "GNSS 启停与读取",
       "sources": [
@@ -274,7 +268,6 @@
         "确认该命令和参数的固件限制"
       ],
       "status": "documented",
-      "hardware_verification": "手册指导，未实测。",
       "reference": "references/operation-guides.md",
       "section": "小区信号",
       "sources": [
@@ -308,7 +301,6 @@
         "确认该命令和参数的固件限制"
       ],
       "status": "documented",
-      "hardware_verification": "手册指导，未实测。",
       "reference": "references/operation-guides.md",
       "section": "Wi-Fi 扫描",
       "sources": [
@@ -336,7 +328,6 @@
         "确认该命令和参数的固件限制"
       ],
       "status": "documented",
-      "hardware_verification": "手册指导，未实测。",
       "reference": "references/operation-guides.md",
       "section": "低功耗",
       "sources": [
