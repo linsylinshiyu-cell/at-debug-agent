@@ -1,0 +1,26 @@
+[
+  {
+    "step": "AT+CPIN?",
+    "observed": "+CME ERROR: 10",
+    "title": "EC800M SIM 未识别",
+    "scope": "EC800M 论坛个案",
+    "finding": "移远支持建议检查 SIM 安装和接口硬件，帖子未确认根因。用于提示检查方向。",
+    "url": "https://forumschinese.quectel.com/t/topic/9583"
+  },
+  {
+    "step": "AT+CEREG?",
+    "observed": "+CEREG: 0,2",
+    "title": "信号有读数，模组仍在搜网",
+    "scope": "EC25 跨型号参考",
+    "finding": "论坛日志中 SIM 就绪且信号有读数，EPS 仍未注册。排查时结合服务小区、运营商和固件版本。不同型号指令须查各自手册。",
+    "url": "https://forums.quectel.com/t/after-updating-ec25-eux-it-is-not-registered-on-the-network/40574"
+  },
+  {
+    "step": "AT+CEREG?",
+    "observed": "+CEREG: 0,0",
+    "title": "COM6 曾报告未注册且未搜索",
+    "scope": "EC600MCN_LE 本机回放及跨型号参考",
+    "finding": "先查询功能模式，再结合信号和小区状态排查。附链是 EC25 注册异常参考，论坛案例的固件结论不外推。",
+    "url": "https://forums.quectel.com/t/after-updating-ec25-eux-it-is-not-registered-on-the-network/40574"
+  }
+]

@@ -1,0 +1,102 @@
+{
+  "source": "ASR/Quectel_LTE_Standard(A)系列_AT命令手册_V1.4.pdf",
+  "version": "1.4",
+  "model_page": 13,
+  "platform": "ASR",
+  "model": "EC600MCN_LE",
+  "model_aliases": [],
+  "firmware": "已观测 LTE01R06A19_C_SDK_A，其他版本待验证",
+  "verification": "手册覆盖 EC600M 系列，所列 9 条只读命令已于 2026-12-24 在 LTE01R06A19_C_SDK_A 实机返回 OK",
+  "prerequisite": "确认型号、固件、AT 命令模式及串口参数，启用文本结果码",
+  "parameters": [],
+  "commands": {
+    "AT+QIACT?": {
+      "source": "ASR/Quectel_LTE_Standard(A)系列_TCP(IP)_应用指导_V1.7.pdf",
+      "version": "1.7",
+      "pdf_page": 27,
+      "purpose": "列出已激活场景和分配的地址",
+      "response": "场景编号、状态、协议类型和 IP 地址",
+      "verification": "文档已核对，指定固件支持情况以实测为准"
+    },
+    "AT+QICSGP=<contextID>": {
+      "source": "ASR/Quectel_LTE_Standard(A)系列_TCP(IP)_应用指导_V1.7.pdf",
+      "version": "1.7",
+      "pdf_page": 26,
+      "purpose": "仅提供场景编号时查询 APN 与鉴权配置",
+      "response": "场景类型、APN、用户名、密码和鉴权方式；工具只记录配置字段是否填写",
+      "verification": "仅允许单个数字场景编号，指定固件支持情况以实测为准"
+    },
+    "AT+CGDCONT?": {
+      "pdf_page": 148,
+      "purpose": "查询 PDP 上下文配置",
+      "response": "上下文编号、协议类型、APN 等；工具仅记录 APN 是否填写",
+      "verification": "文档已核对，指定固件支持情况以实测为准"
+    },
+    "AT+CFUN?": {
+      "pdf_page": 32,
+      "section": "2.21",
+      "purpose": "查询当前功能模式",
+      "response": "+CFUN: <fun> / OK，0 最小功能，1 全功能，3 禁用接收，4 禁用收发，5 禁用 SIM",
+      "urc": "该条目未收录相关上报",
+      "verification": "LTE01R06A19_C_SDK_A 实测返回 +CFUN: 1 和 OK"
+    },
+    "AT": {
+      "pdf_page": 15,
+      "section": "1.3.4",
+      "purpose": "测试通信",
+      "response": "OK",
+      "urc": "该条目未收录相关上报"
+    },
+    "ATI": {
+      "pdf_page": 18,
+      "section": "2.1",
+      "purpose": "设备识别",
+      "response": "Quectel / 型号 / Revision: 固件版本 / OK",
+      "urc": "该条目未收录相关上报"
+    },
+    "AT+CGMM": {
+      "pdf_page": 21,
+      "section": "2.6",
+      "purpose": "查询型号",
+      "response": "型号 / OK",
+      "urc": "该条目未收录相关上报"
+    },
+    "AT+CGMR": {
+      "pdf_page": 21,
+      "section": "2.7",
+      "purpose": "查询固件",
+      "response": "固件版本 / OK",
+      "urc": "该条目未收录相关上报"
+    },
+    "AT+CPIN?": {
+      "pdf_page": 73,
+      "section": "5.3",
+      "purpose": "查询 SIM 密码状态",
+      "response": "+CPIN: <code> / OK，READY 表示无需输入密码",
+      "urc": "该条目未收录相关上报"
+    },
+    "AT+CSQ": {
+      "pdf_page": 89,
+      "section": "6.3",
+      "purpose": "查询信号",
+      "response": "+CSQ: <rssi>,<ber> / OK，RSSI 99 表示未知或不可测",
+      "urc": "该条目未收录相关上报"
+    },
+    "AT+CEREG?": {
+      "pdf_page": 172,
+      "status_pdf_page": 173,
+      "section": "10.14",
+      "purpose": "查询 EPS 注册",
+      "response": "+CEREG: <n>,<stat>[,<tac>,<ci>[,<AcT>]] / OK，状态见 PDF 173 页",
+      "urc": "+CEREG: <stat>[,<tac>,<ci>[,<AcT>]]，受 n 控制"
+    },
+    "AT+CGATT?": {
+      "pdf_page": 147,
+      "section": "10.1",
+      "purpose": "查询分组域附着",
+      "response": "+CGATT: <state> / OK，0 分离，1 附着，章节最大响应时间 140 秒",
+      "urc": "该条目未收录相关上报"
+    }
+  },
+  "document_model": "EC600M 系列"
+}

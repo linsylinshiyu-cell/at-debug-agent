@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AT 排障 Agent</title>
+<link rel="stylesheet" href="/style.css">
+<script src="/app.js" defer></script>
+<body>
+<header class="header">
+  <div><h1>AT 排障 Agent</h1><p id="connection">正在扫描 AT 串口</p></div>
+  <details id="settings">
+    <summary>连接设置</summary>
+    <div class="settings-panel">
+      <label for="port">AT 串口</label>
+      <select id="port"></select>
+      <label for="baud">波特率</label>
+      <input id="baud" type="number" min="1" value="115200">
+      <button type="button" id="scan">刷新串口</button>
+    </div>
+  </details>
+</header>
+<main>
+  <section id="chat" aria-label="排障对话" aria-live="polite">
+    <div class="intro">
+      <h2>遇到什么问题？</h2>
+      <button type="button" id="example">连不上网，帮我看一下</button>
+    </div>
+  </section>
+  <form id="ask">
+    <label for="question">描述模组遇到的问题</label>
+    <div class="input-row">
+      <textarea id="question" maxlength="1500" required rows="2" placeholder="例如：模组今天一直连不上网"></textarea>
+      <button id="send" type="submit" disabled>发送</button>
+    </div>
+    <p id="model" class="meta"></p>
+    <p id="notice" role="status"></p>
+  </form>
+</main>
+</body>
+</html>

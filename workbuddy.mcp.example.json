@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "at-agent": {
+      "command": "D:/AT-Agent/.venv/Scripts/python.exe",
+      "args": [
+        "-m",
+        "tool.server"
+      ],
+      "env": {
+        "PYTHONPATH": "D:/AT-Agent",
+        "PYTHONUTF8": "1",
+        "AT_PORTS": "COM6"
+      }
+    }
+  }
+}

@@ -1,0 +1,10 @@
+.venv/
+/.local-drivers/
+__pycache__/
+*.pdf
+/ASR/
+/E_移芯/
+/G_展锐/
+/logs/
+/reports/
+/cases/
