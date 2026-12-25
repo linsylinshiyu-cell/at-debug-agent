@@ -1,3 +1,12 @@
+## AT Log Studio v1.0.0
+
+Windows 串口日志软件提供 AT 助手、TCP 回显和本地 stdio MCP 接入。下载对应压缩包后，按包内 README 操作。
+
+- [Windows x64 独立版](distributions/1.0.0/ATLogStudio-1.0.0-Windows-x64.zip)
+- [Python 源码版](distributions/1.0.0/ATLogStudio-1.0.0-Python.zip)
+- [AT_CMD Skill](skills/AT_CMD.zip)
+- [SHA-256 校验值](distributions/1.0.0/SHA256SUMS.txt)
+
 # AT 排障 Agent
 
 连接移远 4G 模组，在 WorkBuddy 对话里执行只读 AT 排查。三条工作流覆盖 AT 通信与型号识别、SIM 与网络注册、PDP 数据连接。每一步都会返回发送的指令、脱敏回包、判断和下一步。

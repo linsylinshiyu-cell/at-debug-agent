@@ -12,11 +12,13 @@ description: AT_CMD 模组功能指导、读取、设置和排查。识别厂商
 3. 用 [功能流程目录](catalog/workflows.json) 选适用流程版本。先读 [操作指南](references/operation-guides.md) 或 [移远 LTE Standard(A) TCP 客户端流程](references/quectel-lte-a-tcp-client.md)，再根据 [运行规则](references/runtime-rules.md) 展开当前任务。预置指南未覆盖的参数或功能，按目标查资料目录、读取获准使用的同版 PDF，再归纳当前请求所需的步骤。只有流程和设备适配明确时才执行私有指令。
 4. 在实机发第一条私有指令前，告诉用户识别结果、指令族、手册版本和 PDF 页码。优先使用手册明确给出的无状态查询或测试形式核对当前固件能力。若测试报错或证据不足，给出实测回包并停在相应步骤。
 
-需要查指令原文时，可用 [页码索引](catalog/command-pages.json)，先限定已选文档 ID 和版本，再取匹配指令名。若 WorkBuddy 可用 Python，可运行 `python scripts/find_pages.py find "AT+QIOPEN" --document-id quectel-lte-standard-a-tcpip --version 1.7`，路径相对于 Skill 目录。查询索引用标准库即可，也可直接按 `文档ID@版本` 读取 JSON。匹配页不代表命令或参数得到支持，必须回到适用正文。
+需要查指令原文时，可用 [页码索引](catalog/command-pages.json)，先限定已选文档 ID 和版本，再取匹配指令名。若当前环境可用 Python，可运行 `python scripts/find_pages.py find "AT+QIOPEN" --document-id quectel-lte-standard-a-tcpip --version 1.7`，路径相对于 Skill 目录。查询索引用标准库即可，也可直接按 `文档ID@版本` 读取 JSON。匹配页不代表命令或参数得到支持，必须回到适用正文。
 
 ## 指导、执行和汇报
 
 若设备由 AT 串口日志软件管理，使用 `at-log-studio` MCP。先查 `log_status`，再按需要用 `log_at_send` 或 `log_read`。同一串口由软件持有，其他适配器沿用该连接。用户要求添加一组自定义指令时，用 `log_add_at_group` 保存指令和备注，未知参数保留占位符。保存指令组和实际发送是两个独立操作。
+
+当日志窗口提供 `log_tcp_echo` 和 `log_tcp_result` 且用户要求验证 TCP 客户端回显时，确认目标 IPv4、端口、现有 PDP 场景和回显内容，提交一次任务并提示在窗口核准。以 job_id 查询至结束，按 steps 中的用途、回包、手册页码和判断汇报。区分建连上报、模组发送、TCP 确认和应用回显。运行中不要插入命令或改用其他串口工具。若对端需手动发送，提示在同一连接原样回发，禁止追加行尾。对非回显业务请按业务协议单独核对。
 
 - 用户问「怎么做」时，给出指令顺序、用途、预期回包、分支和页码。实际回包标记为「未执行」。
 - 用户要求实机执行时，使用当前平台可用的串口适配器，例如已连接的日志软件 MCP 或宿主的本地串口能力。优先复用已连接端口，否则枚举现场端口；多个端口难以区分时请用户选定。按已确认的串口参数逐条执行。宿主无法访问串口时可提供步骤，或直接分析用户贴出的回包。
