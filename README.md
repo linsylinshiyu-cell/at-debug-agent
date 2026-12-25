@@ -1,11 +1,19 @@
-## AT Log Studio v1.0.0
+## AT Log Studio v1.4.0
 
-Windows 串口日志软件提供 AT 助手、TCP 回显和本地 stdio MCP 接入。下载对应压缩包后，按包内 README 操作。
-
-- [Windows x64 独立版](distributions/1.0.0/ATLogStudio-1.0.0-Windows-x64.zip)
-- [Python 源码版](distributions/1.0.0/ATLogStudio-1.0.0-Python.zip)
+- [Windows x64 独立版](distributions/1.4.0/ATLogStudio-1.4.0-Windows-x64.zip)
+- [Python 源码版](distributions/1.4.0/ATLogStudio-1.4.0-Python.zip)
 - [AT_CMD Skill](skills/AT_CMD.zip)
-- [SHA-256 校验值](distributions/1.0.0/SHA256SUMS.txt)
+- [SHA-256 校验值](distributions/1.4.0/SHA256SUMS.txt)
+
+在 VS Code 的 Codex 面板打开「Codex 设置 → 打开 config.toml」，填入实际解压路径。
+
+```toml
+[mcp_servers.at_log_studio]
+command = 'D:\Tools\ATLogStudio\ATLogMCP.exe'
+```
+
+打开 AT Log Studio 并勾选「启用 MCP」。在 Codex 新会话中用 log_status 查询串口状态，用 log_read 读取日志。
+
 
 # AT 排障 Agent
 
