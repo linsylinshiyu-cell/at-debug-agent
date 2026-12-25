@@ -1,9 +1,9 @@
-## AT Log Studio v1.4.0
+## AT Log Studio v1.7.0
 
-- [Windows x64 独立版](distributions/1.4.0/ATLogStudio-1.4.0-Windows-x64.zip)
-- [Python 源码版](distributions/1.4.0/ATLogStudio-1.4.0-Python.zip)
+- [Windows x64 独立版](distributions/1.7.0/ATLogStudio-1.7.0-Windows-x64.zip)
+- [Python 源码版](distributions/1.7.0/ATLogStudio-1.7.0-Python.zip)
 - [AT_CMD Skill](skills/AT_CMD.zip)
-- [SHA-256 校验值](distributions/1.4.0/SHA256SUMS.txt)
+- [SHA-256 校验值](distributions/1.7.0/SHA256SUMS.txt)
 
 在 VS Code 的 Codex 面板打开「Codex 设置 → 打开 config.toml」，填入实际解压路径。
 
@@ -13,6 +13,8 @@ command = 'D:\Tools\ATLogStudio\ATLogMCP.exe'
 ```
 
 打开 AT Log Studio 并勾选「启用 MCP」。在 Codex 新会话中用 log_status 查询串口状态，用 log_read 读取日志。
+
+通过 log_at_execute 提交多步 AT 任务，并用 log_at_result 查看执行证据。支持等待提示符、定长收发、异步上报、按回包条件分支，以及原 COM 口重启恢复。TCP 单向发送可通过 tcp_ack_only 核对确认字节数。详见 [通用执行与工况](skills/at-cmd/references/mcp-execution.md)。
 
 
 # AT 排障 Agent
